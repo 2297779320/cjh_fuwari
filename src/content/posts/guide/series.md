@@ -74,6 +74,11 @@ txp《V4L2 源码深度解析》系列（站内收录部分）+ 同域精读：
 - [Octop 托管 CodeBuddy 精读](/posts/ai/octop-codebuddy/)——7×24 在线的 AI 程序员
 - [Voltip 项目精读](/posts/ai/voltip/)——跨四端语音听写的架构
 
+## AI 编程方法论
+
+- [Vibe Coding 与 Spec 驱动开发精读](/posts/ai/vibe-vs-spec/)——三层词义澄清、spec/plan/tasks 三份文档、Spec Kit 与 OpenSpec 工作流
+- [AI 生成的测试怎样才算覆盖了业务](/posts/ai/ai-test-coverage/)——规则推导场景、Oracle 独立性、对应表与变异测试
+
 ## 安全工具
 
 - [Sherlock 使用指南](/posts/linux/sherlock/)——按用户名普查 400+ 社交账号
