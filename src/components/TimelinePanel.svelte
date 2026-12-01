@@ -48,15 +48,17 @@ const groups: YearGroup[] = [...map.entries()]
 				<div class="h-px flex-1 bg-black/10 dark:bg-white/10"></div>
 				<div class="text-sm text-50">{group.posts.length} 篇</div>
 			</div>
-			<ol class="relative ml-2 border-l border-dashed border-black/15 pl-6 dark:border-white/15">
+			<ol>
 				{#each group.posts as post (post.slug)}
-					<li class="relative pb-6 last:pb-1">
+					<li
+						class="relative border-l border-dashed border-black/15 pb-6 pl-5 last:pb-1 dark:border-white/15"
+					>
 						<span
-							class="absolute top-1.5 -left-[7.5px] h-3 w-3 rounded-full bg-[var(--primary)] ring-4 ring-[var(--card-bg)]"
+							class="absolute top-1.5 -left-[6.5px] h-3 w-3 rounded-full bg-[var(--primary)] ring-4 ring-[var(--card-bg)]"
 						></span>
 						<a href={getPostUrlBySlug(post.slug)} class="group block" aria-label={post.data.title}>
 							<div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-50">
-								<time datetime={toDate(post.data.published).toISOString()}>
+								<time class="shrink-0 tabular-nums" datetime={toDate(post.data.published).toISOString()}>
 									{formatDate(toDate(post.data.published))}
 								</time>
 								{#if post.data.category}
@@ -65,7 +67,7 @@ const groups: YearGroup[] = [...map.entries()]
 									</span>
 								{/if}
 								{#if post.data.tags?.length}
-									<span class="truncate">{post.data.tags.map((t) => `#${t}`).join(" ")}</span>
+									<span class="min-w-0 truncate">{post.data.tags.map((t) => `#${t}`).join(" ")}</span>
 								{/if}
 							</div>
 							<div
