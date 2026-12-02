@@ -1,7 +1,7 @@
 ---
 title: 系列索引：全部精读笔记的导航
 published: 2026-11-26
-description: '按主题系列组织的全站文章索引：V4L2/摄像头、Rockchip 媒体栈、显示与颜色、内核基础设施、音频、嵌入式开发、AI Agent 平台、安全工具与边缘 AI。'
+description: '按主题系列组织的全站文章索引：V4L2/摄像头、Rockchip/瑞芯微、显示与颜色、内核基础设施、音频、嵌入式开发、AI Agent 平台、AI 编程方法论、安全工具与边缘 AI。'
 image: 'https://www.loliapi.com/bg/'
 tags: [索引, 导航]
 category: '索引'
@@ -21,20 +21,21 @@ txp《V4L2 源码深度解析》系列（站内收录部分）+ 同域精读：
 - [V4L2 Media Controller 精读](/posts/linux/media-controller/)（第二十篇）——Entity / Pad / Link 怎样描述一条链路
 - [V4L2 视频编解码驱动精读](/posts/linux/v4l2-codec/)——M2M、Stateful/Stateless 与 Request API
 
-## Rockchip 媒体栈
+## Rockchip / 瑞芯微
 
+- [rk3588 使用笔记](/posts/rk3588/rk3588/)——平台烧录与调试备忘
 - [Rockchip DRM/KMS 显示驱动精读](/posts/rk3588/drm-kms/)——KMS 对象模型与原子提交
+- [RV1126B 显示硬件全景精读](/posts/rk3588/rv1126b-display/)——VOP、RGA、DSI 与 RGB 各管什么
+- [DRM/KMS 图层合成精读](/posts/rk3588/layer-blend/)——zpos、Alpha、Blend Mode 与窗口硬限制
+- [屏幕为什么撕裂精读](/posts/rk3588/tearing/)——扫描时序、Page Flip 与缓冲所有权
 - [Rockchip 零拷贝技术精读](/posts/rk3588/zero-copy/)——DMA-BUF 对象链、导出导入与所有权状态机
 - [rk_libs 设计解析与复现指南](/posts/rk3588/rk-libs/)——链路式媒体中间件与从零复现
 - [编译支持 RK3568 硬编码的 ffmpeg](/posts/rk3588/ffmpeg-mpp/)——MPP 录屏实录
 
-## 显示与颜色
+## 显示与颜色（跨平台）
 
-- [RV1126B 显示硬件全景精读](/posts/rk3588/rv1126b-display/)——VOP、RGA、DSI 与 RGB 各管什么
-- [DRM/KMS 图层合成精读](/posts/rk3588/layer-blend/)——zpos、Alpha、Blend Mode 与 RV1126B 的窗口硬限制
-- [屏幕为什么撕裂精读](/posts/rk3588/tearing/)——扫描时序、Page Flip 与缓冲所有权的完整闭环
-- [从 NV12 到 RGB888：视频颜色表示精读](/posts/linux/nv12-rgb-color/)——矩阵、量程、寻址与字节序陷阱
-- [图像在内存里怎样排列精读](/posts/linux/pixel-layout/)——FourCC、Pitch、Offset 与 Modifier 的逐字节验证
+- [从 NV12 到 RGB888：视频颜色表示精读](/posts/linux/nv12-rgb-color/)——矩阵、量程、寻址与字节序
+- [图像在内存里怎样排列精读](/posts/linux/pixel-layout/)——FourCC、Pitch、Offset 与 Modifier
 
 ## 内核基础设施
 
@@ -93,8 +94,7 @@ txp《V4L2 源码深度解析》系列（站内收录部分）+ 同域精读：
 
 - [pybind11 入门实战](/posts/ai/pybind11/)——C 工程师的 Python 绑定指南
 - [openclawA 股助手](/posts/ai/openclawa/)、[openclaw 技能使用](/posts/ai/skill/)
-- [rk3588 使用](/posts/rk3588/rk3588/)
 
 ---
 
-> 说明：站内的 Hermes 五篇与 V4L2 系列文末都带系列导航，可以顺着一路读；新文章会同步补进本页。
+> 说明：V4L2、Hermes 等系列文末都带系列导航，可以顺着一路读；新文章会同步补进本页。
