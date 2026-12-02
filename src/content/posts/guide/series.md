@@ -31,6 +31,8 @@ txp《V4L2 源码深度解析》系列（站内收录部分）+ 同域精读：
 ## 显示与颜色
 
 - [RV1126B 显示硬件全景精读](/posts/rk3588/rv1126b-display/)——VOP、RGA、DSI 与 RGB 各管什么
+- [DRM/KMS 图层合成精读](/posts/rk3588/layer-blend/)——zpos、Alpha、Blend Mode 与 RV1126B 的窗口硬限制
+- [屏幕为什么撕裂精读](/posts/rk3588/tearing/)——扫描时序、Page Flip 与缓冲所有权的完整闭环
 - [从 NV12 到 RGB888：视频颜色表示精读](/posts/linux/nv12-rgb-color/)——矩阵、量程、寻址与字节序陷阱
 - [图像在内存里怎样排列精读](/posts/linux/pixel-layout/)——FourCC、Pitch、Offset 与 Modifier 的逐字节验证
 
