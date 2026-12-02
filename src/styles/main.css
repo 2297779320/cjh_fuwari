@@ -1,3 +1,9 @@
+@import "./scrollbar.css";
+@import "./transition.css";
+@import "./markdown.css";
+@import "./photoswipe.css";
+@import "./expressive-code.css";
+
 @tailwind components;
 
 @layer components {
