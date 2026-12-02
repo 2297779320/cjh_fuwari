@@ -1,3 +1,9 @@
+/*
+ * 全局样式入口（本项目不使用 import.meta.glob 兜底打包样式）。
+ * 规则：src/styles/ 下新增 .css 必须在此处 @import；.styl 由 Layout.astro 显式 import。
+ * 漏加会导致该样式文件不进入构建产物，页面表现为样式缺失。
+ */
+
 @import "./scrollbar.css";
 @import "./transition.css";
 @import "./markdown.css";
