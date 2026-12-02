@@ -2,7 +2,7 @@
 title: Voltip 项目精读：跨四端的语音听写工具是怎么搭的
 published: 2026-10-08
 description: '精读开源项目 sunerpy/voltip：Tauri 双壳 + Rust 核心的分层与依赖纪律、trait 端口化、单契约 UI 状态流、文本注入的平台差异、三条降级链，以及可迁移的工程借鉴点。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=9e73e5d8'
 tags: [Rust, Tauri, 语音识别, 开源项目]
 category: 'AI'
 draft: false

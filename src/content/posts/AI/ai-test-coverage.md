@@ -2,7 +2,7 @@
 title: AI 生成的测试怎样才算覆盖了业务：从规则推导到变异核验
 published: 2026-11-28
 description: '精读小林面试笔记《如何保证 AI 生成的测试用例覆盖关键业务场景》：为什么数量与覆盖率都不算数、从规则推导场景的五个维度、让测试真正触发条件、Oracle 独立性、规则-用例对应表与变异测试。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=ad2b1d0b'
 tags: [AI编程, 测试, 覆盖率, 方法论]
 category: 'AI编程'
 draft: false

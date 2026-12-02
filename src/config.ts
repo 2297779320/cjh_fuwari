@@ -17,7 +17,7 @@ export const siteConfig: SiteConfig = {
 	},
 	banner: {
 		enable: true,
-		src: "https://www.loliapi.com/acg/", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
+		src: "assets/images/banner.jpg", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 		// 如果要使用MP4视频，可以这样配置：
 		// src: "/videos/banner-video.mp4", // 视频文件放在 public/videos/ 目录下
 		// type: "video", // 设置为视频类型
@@ -89,7 +89,7 @@ export const navBarConfig: NavBarConfig = {
 };
 
 export const profileConfig: ProfileConfig = {
-	avatar: "https://www.loliapi.com/acg/pp/", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
+	avatar: "assets/images/demo-avatar.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 	name: "程生",
 	bio: "Dream as if you will live foreverAnd live as if you'll die today",
 	links: [

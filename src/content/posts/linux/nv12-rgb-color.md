@@ -2,7 +2,7 @@
 title: 从 NV12 到 RGB888：视频颜色表示精读
 published: 2026-11-25
 description: '精读 txp《RGB 与 YUV 怎样表示颜色》：Y′CbCr 矩阵、BT.601/709 与 limited/full 量程、NV12 内存寻址、RGB888 字节序陷阱，以及 RV1126B VOP 的 CSC 源码验证。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=54cbf7c3'
 tags: [NV12, YUV, RGB, V4L2, DRM, Rockchip]
 category: '视频采集'
 draft: false

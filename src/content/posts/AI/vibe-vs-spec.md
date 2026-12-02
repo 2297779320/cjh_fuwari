@@ -2,7 +2,7 @@
 title: Vibe Coding 与 Spec 驱动开发精读：什么时候该快，什么时候该写清楚
 published: 2026-11-27
 description: '精读小林面试笔记《Vibe Coding 和 Spec 驱动开发有什么区别》：三层词义澄清、反馈闭环与三个盲区、spec/plan/tasks 三份文档、Spec Kit 与 OpenSpec 的 Skill 工作流、两类不确定性的取舍，以及四段可抄的提示词骨架。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=9cbb726d'
 tags: [AI编程, SpecKit, 方法论, 提示词]
 category: 'AI编程'
 draft: false

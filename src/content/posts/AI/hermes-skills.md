@@ -2,7 +2,7 @@
 title: Hermes 技能与插件精读：版本没来，先把本事装上
 published: 2026-11-14
 description: '精读 One 掌柜《Hermes Agent 先装这 53 个技能》：53 套营销技能、Google Workspace 插件、/steer 中途插话、X 书签与白板插件，以及版本节奏的判断。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=ce64abc8'
 tags: [AI Agent, Hermes, 技能, 插件]
 category: 'AI'
 draft: false

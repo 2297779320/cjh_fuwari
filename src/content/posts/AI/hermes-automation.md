@@ -2,7 +2,7 @@
 title: Hermes 自动化十配置精读：让它睡觉时也在干活
 published: 2026-11-04
 description: '精读《让Hermes全自动工作的10个配置》：网页变化监控、无模型健康检查、晨报与备份、邮件分流、continuity、按任务绑模型、备用链与凭证池、审批建议。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=233e1b1b'
 tags: [AI Agent, Hermes, 自动化, cron]
 category: 'AI'
 draft: false

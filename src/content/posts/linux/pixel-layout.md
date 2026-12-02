@@ -2,7 +2,7 @@
 title: 图像在内存里怎样排列：Pitch、Offset 与 Modifier 精读
 published: 2026-11-26
 description: '精读 txp《一张图像在内存里怎样排列》：FourCC/Pitch/Offset/Modifier 五字段、XRGB 与 NV12 两组逐字节实验、格式平面与显示平面的辨析、ADDFB2 三层校验，以及 RV1126B VOP 把布局写进寄存器的全过程。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=e078b7fd'
 tags: [DRM, V4L2, FourCC, NV12, Rockchip]
 category: '视频采集'
 draft: false

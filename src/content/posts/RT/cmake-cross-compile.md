@@ -2,7 +2,7 @@
 title: CMake 交叉编译构建系统精读
 published: 2026-10-08
 description: '精读 Psyducking《CMake交叉编译构建系统》：工具链文件绕开裸机链接测试、架构选项与 gc-sections 成对配置、现代 target_* 写法、hex/bin 产物生成与 compile_commands.json。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=44c37554'
 tags: [CMake, 交叉编译, 嵌入式, STM32, 构建系统]
 category: '嵌入式开发'
 draft: false

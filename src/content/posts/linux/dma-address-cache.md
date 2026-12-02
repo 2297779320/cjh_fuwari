@@ -2,7 +2,7 @@
 title: 'Linux DMA 地址与缓存精读：分配好内存，为什么不能直接交给设备'
 published: 2026-12-02
 description: '精读飞一样的成长《DMA 地址与缓存》：分配/映射/启动三件事、三种地址、mask 与 IOMMU 各管哪段、clean 与 invalidate、coherent 与 streaming 的选择、所有权交接与 SG 段数，以及一张可见性/顺序/停止的三角表。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=5f1e3dad'
 tags: [DMA, IOMMU, 缓存一致性, linux, 驱动]
 category: '系统编程'
 draft: false

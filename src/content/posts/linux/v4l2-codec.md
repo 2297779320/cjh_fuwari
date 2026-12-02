@@ -2,7 +2,7 @@
 title: V4L2 视频编解码驱动精读
 published: 2026-09-17
 description: '精读深研集《V4L2 视频编解码驱动框架》：M2M 设备模型、Buffer 状态机、Stateful 与 Stateless 两种驱动模型、Request API 原子提交，以及码率不稳与画面撕裂两个实战案例。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=76238011'
 tags: [V4L2, M2M, 编解码, linux, 驱动]
 category: '视频采集'
 draft: false

@@ -2,7 +2,7 @@
 title: V4L2 驱动对象模型精读
 published: 2026-09-16
 description: '精读 txp《v4l2驱动学习：建立 Linux V4L2 驱动对象模型》，梳理 V4L2 四大框架、七大核心对象的职责边界，以及用 VIMC/IMX335/RKCIF 三个实例验证对象模型的学习路径。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=bc481d3f'
 tags: [v4l2, linux, 驱动]
 category: '视频采集'
 draft: false

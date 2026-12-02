@@ -2,7 +2,7 @@
 title: RV1126B 显示硬件全景精读：VOP、RGA、DSI 与 RGB 各管什么
 published: 2026-11-23
 description: '精读 txp《RV1126B 显示硬件全景》：VOP/RGA/DSI/RGB/Panel 的职责分工、两条显示路径的取舍、三条典型数据路径、DDR 带宽估算与九条分层定位表。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=a7917d32'
 tags: [Rockchip, RV1126B, VOP, RGA, DSI, 显示]
 category: '瑞芯微'
 draft: false

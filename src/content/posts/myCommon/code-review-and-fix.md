@@ -2,7 +2,7 @@
 title: myCommon 嵌入式 C 框架：一次完整的代码审查与修复实践
 published: 2026-08-14
 description: 对 myCommon 消息框架的 55 个 C 源码文件做五轴审查，发现并修复 20+ 个严重缺陷（含远程可触发的堆破坏），并在 Docker Linux + ASan/UBSan 环境下验证。
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=df05016a'
 tags: [c, 代码审查, 嵌入式, 安全, docker, gcc]
 category: 'myCommon'
 draft: false 

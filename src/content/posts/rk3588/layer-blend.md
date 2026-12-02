@@ -2,7 +2,7 @@
 title: DRM/KMS 图层合成精读：zpos、Alpha 与 Blend Mode（RV1126B 落地）
 published: 2026-12-01
 description: '精读 txp《DRM/KMS 图层合成》：软件预合成与 VOP overlay 的取舍、zpos 与 Alpha 的正交关系、三种混合公式与黑底黑边成因、RV1126B 两个物理窗口的 Alpha 硬限制与 Multi-area 真相、Atomic 六项校验与九种现象排查。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=56aaec4d'
 tags: [DRM, KMS, Alpha, RV1126B, Rockchip, 显示]
 category: '瑞芯微'
 draft: false

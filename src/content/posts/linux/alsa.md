@@ -2,7 +2,7 @@
 title: 音频开发
 published: 2025-12-16
 description: ''
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=6a77d0c3'
 tags: [alsa,linux]
 category: '音频开发'
 draft: false 

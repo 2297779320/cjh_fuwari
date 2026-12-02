@@ -2,7 +2,7 @@
 title: QEMU 运行 ARM64 Windows：SeawayEdge 安装教程
 published: 2026-09-10
 description: '在 QEMU 中安装 ARM64 Windows 系统镜像 SeawayEdge，涵盖 Windows 与 Linux 两种宿主机环境，重点讲解 virtio 驱动的加载。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=f639cafe'
 tags: [QEMU, 虚拟化, ARM64]
 category: '虚拟化'
 draft: false

@@ -2,7 +2,7 @@
 title: mmap 内存映射精读
 published: 2026-09-17
 description: '精读 leaffei《mmap 内存映射详解》：文件映射、共享内存、匿名内存三种用法，mmap 与 read/write 的性能对比，madvise/mprotect，以及 SIGBUS、MAP_FIXED 等六个常见坑。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=76ca32ea'
 tags: [mmap, linux, 系统编程]
 category: '系统编程'
 draft: false

@@ -2,7 +2,7 @@
 title: Oh My Hermes 精读：把 agent 编排做成基础设施
 published: 2026-11-12
 description: '精读布鲁斯AI《给 Hermes 装上一群同事》：OMH 的 lane 编排、/dag-ulw 的 DAG 执行与写范围隔离、18 类工作各自模型链、153 个自动路由技能，以及「没验证过不算做完」的四级完成状态。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=42a25056'
 tags: [AI Agent, Hermes, 编排, 开源项目]
 category: 'AI'
 draft: false

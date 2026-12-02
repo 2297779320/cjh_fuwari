@@ -2,7 +2,7 @@
 title: 诗词收藏
 published: 2025-12-16
 description: ''
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=6dcacd13'
 tags: [诗词]
 category: '诗词'
 draft: false 

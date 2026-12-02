@@ -2,7 +2,7 @@
 title: Claude Code 应用与实践：图解专栏精读笔记
 published: 2026-09-10
 description: '精读小林coding《图解 Claude Code》专栏实践技巧方向的 5 篇文章，提炼 CLAUDE.md、大代码库、Skill、SDD、需求盘问工具的精华要点。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=92462da7'
 tags: [Claude Code, AI编程]
 category: 'AI'
 draft: false

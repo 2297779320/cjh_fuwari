@@ -2,7 +2,7 @@
 title: Sherlock 使用指南：按用户名普查 400+ 社交账号
 published: 2026-11-05
 description: 'Sherlock 上手指南：pipx/docker 安装、单/多用户名用法、全部命令行参数速查、输出格式与误报核实，以及 data.json 探测规则的原理与使用边界。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=1a9ee651'
 tags: [OSINT, 安全工具, Python]
 category: '安全工具'
 draft: false

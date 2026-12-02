@@ -2,7 +2,7 @@
 title: Hermes 生态五项目精读：驾驶舱、货架、编排器、手册与仪表盘
 published: 2026-11-11
 description: '精读 AI 小登登《炸场 Hermes 生态，这 5 个项目建议收藏》：Workspace 可视化驾驶舱、Awesome 避坑目录、OMH 编排器、橙皮书中文手册、HUD 仪表盘——按星数排列的生态全景。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=2fba864a'
 tags: [AI Agent, Hermes, 生态, 开源项目]
 category: 'AI'
 draft: false

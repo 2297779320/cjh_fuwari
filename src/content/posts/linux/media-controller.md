@@ -2,7 +2,7 @@
 title: V4L2 Media Controller 精读：Entity、Pad、Link 怎样描述一条链路
 published: 2026-11-17
 description: '精读 txp《V4L2 源码解析》第二十篇：Entity/Pad/Link 三对象语义、三种 Link 类型与标志、三个核心函数的源码、VIMC 完整拓扑，以及九条常见误解与 media-ctl 调试。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=abfbfd1e'
 tags: [V4L2, MediaController, linux, 摄像头, 源码]
 category: '视频采集'
 draft: false

@@ -2,7 +2,7 @@
 title: C 语言去样板代码十技巧精读
 published: 2026-11-05
 description: '精读嵌入式工程师之路《这 10 个 C 语言技巧》：从指定初始化器、查表、X-Macro 到 container_of、链接段自注册，每个技巧的适用场景与坑，附速查表与分级引入顺序。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=c3ece6bb'
 tags: [C语言, 嵌入式, 代码质量]
 category: '嵌入式开发'
 draft: false

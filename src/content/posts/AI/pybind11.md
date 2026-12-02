@@ -2,7 +2,7 @@
 title: pybind11 入门实战：C 工程师的 Python 绑定指南
 published: 2026-09-17
 description: 'pybind11 v3 入门实战：最小示例、三种构建方式、C 项目接入骨架、STL/NumPy 绑定，以及值语义、GIL、生命周期四个 C 工程师最容易踩的坑。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=196b2805'
 tags: [pybind11, C++, Python, FFI]
 category: 'AI'
 draft: false

@@ -2,7 +2,7 @@
 title: DeepSeek Harness 进阶：profile/bundle/patch 与插件开发契约
 published: 2026-10-08
 description: '精读云朵君《DeepSeek Harness 保姆级使用教程》（基于官方 0.1.2-alpha.1 源码）：profile/bundle/patch 组装模型、插件开发契约（inject/effect/defineTool）、seam 三角色、headless 与 Python SDK，以及六条真实边界。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=18a99064'
 tags: [DeepSeek, AI Agent, DSH, TypeScript, 插件开发]
 category: 'AI'
 draft: false

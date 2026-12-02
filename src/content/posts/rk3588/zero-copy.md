@@ -2,7 +2,7 @@
 title: Rockchip 零拷贝技术精读
 published: 2026-09-16
 description: '精读 txp《rk平台上的零拷贝技术到底是咋回事？》：DMA-BUF 对象链、V4L2/VB2 导出导入全链路、MPP 缓冲导入、所有权状态机、stride 陷阱、同步纪律与验证方法。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=bf60a0e5'
 tags: [Rockchip, DMA-BUF, 零拷贝, V4L2, MPP]
 category: '瑞芯微'
 draft: false

@@ -2,7 +2,7 @@
 title: rk_libs 设计解析：链路式媒体中间件与从零复现指南
 published: 2026-09-20
 description: '基于 rk_libs 仓库源码的深度解析：Link 框架的注册/创建/绑定机制、拉模型流水线、对象池零拷贝数据面、六条工程基线，以及一套已经实测跑通的 minilink 复现骨架（20 万帧 RSS 零增长）与八个实战坑。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=8b64682f'
 tags: [Rockchip, C语言, 多媒体, 架构设计]
 category: '瑞芯微'
 draft: false

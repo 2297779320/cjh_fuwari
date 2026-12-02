@@ -2,7 +2,7 @@
 title: 个人理解的openclaw技能使用
 published: 2026-04-07
 description: ''
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=421d657f'
 tags: [openclaw]
 category: 'AI'
 draft: false 

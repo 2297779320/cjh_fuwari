@@ -2,7 +2,7 @@
 title: 软件开发架构
 published: 2026-02-16
 description: ''
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=1e25b1fe'
 tags: [linux]
 category: '软件开发'
 draft: false 

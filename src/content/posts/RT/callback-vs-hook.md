@@ -2,7 +2,7 @@
 title: 回调函数与钩子函数精读
 published: 2026-09-17
 description: '精读一枚嵌入式码农《回调函数和钩子函数》：控制反转与依赖方向、weak/条件编译/函数指针三种实现、FreeRTOS 与 STM32 HAL 活标本、六维对比与选型标准、四个工程坑。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=2e2c5d37'
 tags: [C语言, 回调函数, 钩子函数, RTOS, 嵌入式]
 category: '嵌入式开发'
 draft: false

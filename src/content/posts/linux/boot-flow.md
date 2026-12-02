@@ -2,7 +2,7 @@
 title: 嵌入式 Linux 启动流程精读
 published: 2026-09-17
 description: '精读 Psyducking《Linux启动流程》：BootROM → SPL → U-Boot → 内核 → 根文件系统 → init 的完整链路，每级失败现象与排查手段（earlycon、NFS 隔离、addr2line）。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=0d0ec49c'
 tags: [嵌入式, U-Boot, Linux, 启动流程, Bring-up]
 category: '嵌入式Linux'
 draft: false

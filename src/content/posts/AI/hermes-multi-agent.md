@@ -2,7 +2,7 @@
 title: Hermes 多 Agent 方案精读：一个 profile 一个 Bot
 published: 2026-09-30
 description: '精读《Hermes 多Agent方案》：profile-per-Bot 的分工模型、桌面版 Bots 界面、无界面环境的 profile+网关路线、飞书/企微/个人微信群聊协作对比、三人视频团队 5 步实操与 --clone 排坑，以及 AGENTS.md 协作手册与 SOUL.md 人格范本。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=a9053920'
 tags: [AI Agent, Hermes, 多Agent, 飞书]
 category: 'AI'
 draft: false

@@ -2,7 +2,7 @@
 title: 嵌入式音频对讲技术精读
 published: 2026-09-16
 description: '精读 txp《对讲方案选型、硬件链路、音频引擎、RTP/WebRTC，到弱网、AEC 与量产测试的完整技术拆解》：方案选型、AEC 要点、Opus/RTP/Jitter Buffer、WebRTC 架构与延迟预算。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=6f2eefb4'
 tags: [音频, 对讲, WebRTC, AEC, Opus]
 category: '音频对讲'
 draft: false

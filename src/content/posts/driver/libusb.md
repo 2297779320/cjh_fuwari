@@ -2,7 +2,7 @@
 title: libusb 驱动X应用
 published: 2025-12-16
 description: ''
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=eba9a07e'
 tags: [应用]
 category: '软件开发'
 draft: false 

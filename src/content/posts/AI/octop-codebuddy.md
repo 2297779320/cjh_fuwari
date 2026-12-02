@@ -2,7 +2,7 @@
 title: Octop 托管 CodeBuddy 精读：7×24 在线的 AI 程序员
 published: 2026-11-25
 description: '精读腾讯云《Octop 托管 CodeBuddy 实战》：托管专家与原生专家的差别、知识库/连接器/通道复用、定时 PR 巡检提示词与专家团 SOP 分工。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=0c9a7036'
 tags: [AI Agent, Octop, CodeBuddy, 腾讯云]
 category: 'AI'
 draft: false

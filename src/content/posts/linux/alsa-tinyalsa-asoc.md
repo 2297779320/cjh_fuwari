@@ -2,7 +2,7 @@
 title: ALSA/TinyALSA 与内核音频驱动精读
 published: 2026-09-17
 description: '精读深研集《ALSA/TinyALSA 与内核音频驱动》：Android 音频栈的最后一公里，ALSA 架构、TinyALSA 选型逻辑、ASoC 三层模型、DAPM 声明式电源管理与两个实战排障案例。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=4fab6d34'
 tags: [ALSA, ASoC, DAPM, TinyALSA, linux, 驱动]
 category: '音频开发'
 draft: false

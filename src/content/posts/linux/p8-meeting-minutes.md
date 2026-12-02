@@ -2,7 +2,7 @@
 title: SOPHGO CV84x6 上的 LLM 应用：P8 会议纪要复盘
 published: 2026-11-25
 description: '从 morphedge 的 P8 会议纪要出发，复盘 CV84x6 边缘芯片上跑 LLM 应用的真实工程账：LLM-TPU bmodel、单路重资源与模型切换、与 ASR 抢 NPU 的串行化、HTTPS 单入口与落盘依赖。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=50048c63'
 tags: [SOPHGO, CV84x6, LLM, 边缘AI, 会议纪要]
 category: '边缘AI'
 draft: false

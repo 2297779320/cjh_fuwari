@@ -2,7 +2,7 @@
 title: openclawA股助手
 published: 2026-04-07
 description: ''
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=d21c3f21'
 tags: [openclaw]
 category: 'AI'
 draft: false 

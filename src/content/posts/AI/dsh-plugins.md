@@ -3,7 +3,7 @@ title: DeepSeek Harness 插件生态精读：20 个插件的分类整理
 published: 2026-10-08
 updated: 2026-10-29
 description: '综合七篇 DSH 实测文章：插件按功能域分类整理（市场、效率、上下文、回退、能力扩展、观测），含实测勘误、装了又卸的三类反例、隐私风险提醒与选装建议。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=15a922b7'
 tags: [DeepSeek, AI Agent, DSH, 插件]
 category: 'AI'
 draft: false

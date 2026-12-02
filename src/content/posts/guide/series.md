@@ -2,7 +2,7 @@
 title: 系列索引：全部精读笔记的导航
 published: 2026-11-26
 description: '按主题系列组织的全站文章索引：V4L2/摄像头、Rockchip/瑞芯微、显示与颜色、内核基础设施、音频、嵌入式开发、AI Agent 平台、AI 编程方法论、安全工具与边缘 AI。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=6b9c3e47'
 tags: [索引, 导航]
 category: '索引'
 draft: false

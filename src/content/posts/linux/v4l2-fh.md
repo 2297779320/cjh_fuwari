@@ -2,7 +2,7 @@
 title: V4L2 源码深度解析（三）精读：同一个 /dev/videoX 被多次打开，状态如何管理
 published: 2026-10-08
 description: '精读 txp《V4L2 源码深度解析（三）》：fd/struct file/video_device/v4l2_fh 四对象辨析、v4l2_fh 生命周期五函数、优先级两层语义、锁边界与三步退出，附典型错误对照。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=0cd57643'
 tags: [V4L2, linux, 驱动]
 category: '视频采集'
 draft: false

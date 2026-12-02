@@ -2,7 +2,7 @@
 title: V4L2 STREAMOFF 与退出路径精读：停止、取消、释放不是一回事
 published: 2026-10-19
 description: '精读 txp《V4L2 源码解析》第十篇：STREAMOFF 的三层依赖链（停止运行/取消排队/释放存储）、VIMC 停止顺序、阻塞 DQBUF 的退出、异常回滚分类，以及写 stop_streaming 的六项检查清单。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=caee2b96'
 tags: [V4L2, VB2, linux, 驱动, 源码]
 category: '视频采集'
 draft: false

@@ -2,7 +2,7 @@
 title: 屏幕为什么撕裂：扫描时序、Page Flip 与缓冲所有权（RV1126B）
 published: 2026-12-02
 description: '精读 txp《屏幕画面撕裂的成因与解决》：1080p60 时序实算、五类显示异常辨析、VBlank/VSync/FS_INTR 四层、双缓冲与 Page Flip 的三个时刻、RV1126B 的 ISR 与旧 FB 回收、V4L2 直显的 QBUF 时机与九状态机。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=8315b953'
 tags: [DRM, RV1126B, Rockchip, V4L2, 显示, 撕裂]
 category: '瑞芯微'
 draft: false

@@ -2,7 +2,7 @@
 title: Linux DMA 驱动框架精读：一次搬运究竟经过哪些模块
 published: 2026-10-07
 description: '精读 txp《图解 Linux DMA 驱动框架》：DMA Mapping/DMAEngine/DMA-BUF 的职责边界、DW AXI DMAC 的注册与申请、memcpy 从 prep 到回调的六步、三种地址视角，以及摄像头链路的常见误解。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=b34d0d54'
 tags: [DMA, DMAEngine, DMA-BUF, linux, 驱动]
 category: '系统编程'
 draft: false

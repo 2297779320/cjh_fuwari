@@ -2,7 +2,7 @@
 title: 律师的二十一条军规
 published: 2026-02-15
 description: '看律师辩论魔怔的后果'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=08ebcf47'
 tags: [律师]
 category: '法律'
 draft: false 

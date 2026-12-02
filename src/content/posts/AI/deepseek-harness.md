@@ -2,7 +2,7 @@
 title: DeepSeek Harness 安装入门精读
 published: 2026-09-17
 description: '精读杨比耶《DeepSeek Harness 安装入门教程》：AI Agent = 大模型 + Harness 的核心概念、三种安装方式怎么选、API Key 配置与权限设置要点。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=415deaaf'
 tags: [DeepSeek, AI Agent, Harness]
 category: 'AI'
 draft: false

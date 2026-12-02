@@ -2,7 +2,7 @@
 title: 编译支持 RK3568 硬编码的 ffmpeg（MPP 录屏实录）
 published: 2026-09-17
 description: '交叉编译支持 RK3568 VPU 硬编码的 ffmpeg 全流程：libdrm、MPP、ffmpeg-rockchip 三步走，录屏 CPU 占用从 97% 降到 30%。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=f7c50a27'
 tags: [RK3568, ffmpeg, MPP, 硬编码, 交叉编译]
 category: '瑞芯微'
 draft: false

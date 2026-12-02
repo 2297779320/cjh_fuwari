@@ -2,7 +2,7 @@
 title: Rockchip DRM/KMS 显示驱动精读
 published: 2026-09-16
 description: '精读 txp《Rockchip 平台 DRM/KMS 显示驱动入门教程》：从像素到屏幕的完整链路、DRM 核心对象、Atomic KMS 原理、设备树点屏移植七层路线与调试诊断方法。'
-image: 'https://www.loliapi.com/bg/'
+image: 'https://www.dmoe.cc/random.php?p=c88545ec'
 tags: [DRM, KMS, Rockchip, linux, 驱动]
 category: '瑞芯微'
 draft: false
