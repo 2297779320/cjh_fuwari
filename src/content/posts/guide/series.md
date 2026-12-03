@@ -24,6 +24,7 @@ txp《V4L2 源码深度解析》系列（站内收录部分）+ 同域精读：
 ## Rockchip / 瑞芯微
 
 - [rk3588 使用笔记](/posts/rk3588/rk3588/)——平台烧录与调试备忘
+- [Linux 显示软件栈精读](/posts/rk3588/display-stack/)——fbdev、DRM、KMS 与 Qt/Weston/SDL 的分层地图
 - [Rockchip DRM/KMS 显示驱动精读](/posts/rk3588/drm-kms/)——KMS 对象模型与原子提交
 - [RV1126B 显示硬件全景精读](/posts/rk3588/rv1126b-display/)——VOP、RGA、DSI 与 RGB 各管什么
 - [DRM/KMS 图层合成精读](/posts/rk3588/layer-blend/)——zpos、Alpha、Blend Mode 与窗口硬限制
