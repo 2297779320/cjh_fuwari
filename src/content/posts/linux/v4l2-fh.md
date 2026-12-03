@@ -134,4 +134,4 @@ VIMC 捕获节点 `open = v4l2_fh_open`、`release = vb2_fop_release`——名�
 
 ## V4L2 系列导航
 
-[对象模型](/posts/linux/v4l2-driver-model/) · [文件句柄](/posts/linux/v4l2-fh/) · [STREAMOFF](/posts/linux/v4l2-streamoff/) · [Media Controller](/posts/linux/media-controller/) · [编解码](/posts/linux/v4l2-codec/)
+[对象模型](/posts/linux/v4l2-driver-model/) · [文件句柄](/posts/linux/v4l2-fh/) · [STREAMOFF](/posts/linux/v4l2-streamoff/) · [USERPTR](/posts/linux/v4l2-userptr/) · [Media Request](/posts/linux/media-request/) · [设备组织](/posts/linux/v4l2-device/) · [Media Controller](/posts/linux/media-controller/) · [编解码](/posts/linux/v4l2-codec/)

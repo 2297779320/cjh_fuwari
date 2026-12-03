@@ -226,3 +226,7 @@ VIMC 里 `v4l2_dev.mdev` 指向 `mdev`，所以子设备注册时会顺带登记
 - 原文：[从一个采集节点到整套设备——v4l2_device.c 深度解析 — txp@飞一样的成长（微信公众号）](https://mp.weixin.qq.com/s/IlRnt5RqW6GFXw3D86kGwg)（《V4L2 源码解析》第十六篇）
 - 原文以 `drivers/media/v4l2-core/v4l2-device.c` 与 VIMC（`vimc-core.c`/`vimc-common.c`/`vimc-capture.c`）为线索
 - 站内相关：[《V4L2 驱动对象模型精读》](/posts/linux/v4l2-driver-model/)、[《V4L2 文件句柄精读》](/posts/linux/v4l2-fh/)、[《V4L2 STREAMOFF 精读》](/posts/linux/v4l2-streamoff/)、[《V4L2 Media Controller 精读》](/posts/linux/media-controller/)
+
+## V4L2 系列导航
+
+[对象模型](/posts/linux/v4l2-driver-model/) · [文件句柄](/posts/linux/v4l2-fh/) · [STREAMOFF](/posts/linux/v4l2-streamoff/) · [USERPTR](/posts/linux/v4l2-userptr/) · [Media Request](/posts/linux/media-request/) · [设备组织](/posts/linux/v4l2-device/) · [Media Controller](/posts/linux/media-controller/) · [编解码](/posts/linux/v4l2-codec/)

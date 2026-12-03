@@ -13,15 +13,18 @@ lang: 'zh-CN'
 
 ## V4L2 / 摄像头源码系列
 
-txp《V4L2 源码深度解析》系列（站内收录部分）+ 同域精读：
+txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列：
 
 - [V4L2 驱动对象模型精读](/posts/linux/v4l2-driver-model/)——video_device / v4l2_fh / VB2 的对象地图
-- [V4L2 文件句柄精读](/posts/linux/v4l2-fh/)（系列第三篇）——同一 /dev/videoX 多次打开，状态归谁管
+- [V4L2 文件句柄精读](/posts/linux/v4l2-fh/)（第三篇）——同一 /dev/videoX 多次打开，状态归谁管
 - [V4L2 STREAMOFF 与退出路径精读](/posts/linux/v4l2-streamoff/)（第十篇）——停止、取消、释放三层依赖链
-- [V4L2 Media Controller 精读](/posts/linux/media-controller/)（第二十篇）——Entity / Pad / Link 怎样描述一条链路
-- [V4L2 设备组织精读](/posts/linux/v4l2-device/)（第十六篇）——v4l2_device 怎样把一套设备串起来
-- [V4L2 Media Request 精读](/posts/linux/media-request/)（第十五篇）——把一帧图像和它的参数绑在一起
 - [V4L2 USERPTR 精读](/posts/linux/v4l2-userptr/)（第十二篇）——应用自己的内存怎样交给驱动
+- [V4L2 Media Request 精读](/posts/linux/media-request/)（第十五篇）——把一帧图像和它的参数绑在一起
+- [V4L2 设备组织精读](/posts/linux/v4l2-device/)（第十六篇）——v4l2_device 怎样把一套设备串起来
+- [V4L2 Media Controller 精读](/posts/linux/media-controller/)（第二十篇）——Entity / Pad / Link 怎样描述一条链路
+
+同域精读：
+
 - [V4L2 视频编解码驱动精读](/posts/linux/v4l2-codec/)——M2M、Stateful/Stateless 与 Request API
 
 ## Rockchip / 瑞芯微
