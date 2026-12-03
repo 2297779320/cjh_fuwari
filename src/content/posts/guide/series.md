@@ -19,6 +19,9 @@ txp《V4L2 源码深度解析》系列（站内收录部分）+ 同域精读：
 - [V4L2 文件句柄精读](/posts/linux/v4l2-fh/)（系列第三篇）——同一 /dev/videoX 多次打开，状态归谁管
 - [V4L2 STREAMOFF 与退出路径精读](/posts/linux/v4l2-streamoff/)（第十篇）——停止、取消、释放三层依赖链
 - [V4L2 Media Controller 精读](/posts/linux/media-controller/)（第二十篇）——Entity / Pad / Link 怎样描述一条链路
+- [V4L2 设备组织精读](/posts/linux/v4l2-device/)（第十六篇）——v4l2_device 怎样把一套设备串起来
+- [V4L2 Media Request 精读](/posts/linux/media-request/)（第十五篇）——把一帧图像和它的参数绑在一起
+- [V4L2 USERPTR 精读](/posts/linux/v4l2-userptr/)（第十二篇）——应用自己的内存怎样交给驱动
 - [V4L2 视频编解码驱动精读](/posts/linux/v4l2-codec/)——M2M、Stateful/Stateless 与 Request API
 
 ## Rockchip / 瑞芯微
@@ -54,6 +57,7 @@ txp《V4L2 源码深度解析》系列（站内收录部分）+ 同域精读：
 - [回调函数与钩子函数精读](/posts/rt/callback-vs-hook/)——关系 vs 位置，接口设计的两把尺子
 - [CMake 交叉编译构建系统精读](/posts/rt/cmake-cross-compile/)——工具链文件、target_* 与产物生成
 - [C 语言去样板代码十技巧精读](/posts/rt/c-tips/)——指定初始化器、X-Macro 与链接段自注册
+- [嵌入式私有 SDK 设计模式精读](/posts/rt/sdk-design-patterns/)——两个边界、ops 表、注册表与观察者
 - [嵌入式 Linux 启动流程精读](/posts/linux/boot-flow/)——BootROM 到 init 的逐级排查
 
 ## AI Agent 平台
