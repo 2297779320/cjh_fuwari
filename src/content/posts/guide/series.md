@@ -90,6 +90,13 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 - [Vibe Coding 与 Spec 驱动开发精读](/posts/ai/vibe-vs-spec/)——三层词义澄清、spec/plan/tasks 三份文档、Spec Kit 与 OpenSpec 工作流
 - [AI 生成的测试怎样才算覆盖了业务](/posts/ai/ai-test-coverage/)——规则推导场景、Oracle 独立性、对应表与变异测试
 
+## AI Agent 原理与面试
+
+同一场腾讯游戏安全后台一面的复盘，按「AI 应用侧」与「系统基础侧」拆成两篇，互为上下篇：
+
+- [Agent 与大模型推理 11 问](/posts/ai/agent-llm-interview-11/)——Agent Loop 五步闭环、工具为何在模型外执行、Prefill/Decode 两阶段、采样参数、QKV 与 KV Cache 的显存账、规则层路由与 Harness 消融实验
+- [进程、解释器与 Web 框架 6 问](/posts/linux/os-web-framework-6/)——fork + execve 四步、脚本与解释器的关系、JVM 的解释与 JIT 混合、FastAPI 的异步与流式、DispatcherServlet 六关、注解加反射的路由分发
+
 ## 安全工具
 
 - [Sherlock 使用指南](/posts/linux/sherlock/)——按用户名普查 400+ 社交账号
