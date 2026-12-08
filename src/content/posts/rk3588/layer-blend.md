@@ -202,6 +202,10 @@ zpos 映射在 `vop_crtc_atomic_check()` 里完成：找各物理窗口对应的
 
 和站内几篇的关系：本篇的「窗口能力」承接[《RV1126B 显示硬件全景》](/posts/rk3588/rv1126b-display/)；「像素字节与 Alpha 位布局」承接[《图像内存布局精读》](/posts/linux/pixel-layout/)；「帧何时可复用」承接[《零拷贝精读》](/posts/rk3588/zero-copy/)的所有权状态机。四篇合读，显示链路从**内存 → 颜色 → 硬件分工 → 合成参数**就完整了。
 
+## DRM 系列导航
+
+[显示软件栈](/posts/rk3588/display-stack/) · [对象边界](/posts/rk3588/drm-object-boundaries/) · [驱动与点屏](/posts/rk3588/drm-kms/) · [图层合成](/posts/rk3588/layer-blend/) · [Atomic 提交](/posts/rk3588/drm-atomic/) · [节点与权限](/posts/rk3588/drm-card-render/) · [屏幕撕裂](/posts/rk3588/tearing/) · [调试工具](/posts/rk3588/drm-debug-tools/) · [RV1126B 硬件](/posts/rk3588/rv1126b-display/)
+
 ## 参考资料
 
 - 原文：[DRM/KMS 图层合成：Z-order、Alpha 与 Blend Mode — txp@飞一样的成长（微信公众号）](https://mp.weixin.qq.com/s/aEnOk8ds7l5VWNsdYPbMlg)

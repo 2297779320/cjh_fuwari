@@ -207,6 +207,10 @@ QBUF 前至少满足五项：① 摄像头已完成本次写入；② DRM 显示
 
 站内可以连成一条线：[《图像内存布局》](/posts/linux/pixel-layout/)说清「一块缓冲长什么样」→ [《图层合成》](/posts/rk3588/layer-blend/)说清「多块怎么叠」→ 本篇说清「一块缓冲什么时候能换、什么时候能还」→ [《V4L2 STREAMOFF》](/posts/linux/v4l2-streamoff/)说清「整个队列怎么退出」。四篇合读，缓冲区从生到死就闭环了。
 
+## DRM 系列导航
+
+[显示软件栈](/posts/rk3588/display-stack/) · [对象边界](/posts/rk3588/drm-object-boundaries/) · [驱动与点屏](/posts/rk3588/drm-kms/) · [图层合成](/posts/rk3588/layer-blend/) · [Atomic 提交](/posts/rk3588/drm-atomic/) · [节点与权限](/posts/rk3588/drm-card-render/) · [屏幕撕裂](/posts/rk3588/tearing/) · [调试工具](/posts/rk3588/drm-debug-tools/) · [RV1126B 硬件](/posts/rk3588/rv1126b-display/)
+
 ## 参考资料
 
 - 原文：[屏幕画面为什么撕裂：从 VOP 扫描、Page Flip 到缓冲区管理 — txp@飞一样的成长（微信公众号）](https://mp.weixin.qq.com/s/eUwzubR5sh5zML1sPqEE5g)

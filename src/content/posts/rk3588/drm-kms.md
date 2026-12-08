@@ -124,6 +124,10 @@ dmesg | grep -Ei 'iommu|page fault|vop|drm'                   # IOMMU 故障
 
 结合上一篇的体会：V4L2 和 DRM 这两个子系统套路相通——都是"一组标准对象 + 注册时机 + 用户态入口"的模型，把对象职责和边界先建立起来，再去读平台代码，效率完全不一样。
 
+## DRM 系列导航
+
+[显示软件栈](/posts/rk3588/display-stack/) · [对象边界](/posts/rk3588/drm-object-boundaries/) · [驱动与点屏](/posts/rk3588/drm-kms/) · [图层合成](/posts/rk3588/layer-blend/) · [Atomic 提交](/posts/rk3588/drm-atomic/) · [节点与权限](/posts/rk3588/drm-card-render/) · [屏幕撕裂](/posts/rk3588/tearing/) · [调试工具](/posts/rk3588/drm-debug-tools/) · [RV1126B 硬件](/posts/rk3588/rv1126b-display/)
+
 ## 参考资料
 
 - 原文：[Rockchip 平台 DRM/KMS 显示驱动入门教程 — txp@飞一样的成长（微信公众号）](https://mp.weixin.qq.com/s/dAtjyZX9UeO0DmW3TKsjCQ)

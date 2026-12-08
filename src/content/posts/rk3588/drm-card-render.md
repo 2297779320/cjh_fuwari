@@ -104,6 +104,10 @@ RK3588 上，**Mali 负责生成图像，VOP2 负责显示图像**。选节点�
 
 排查权限问题时按层走：`open` 失败是文件权限，`ioctl` 失败但 open 成功是 `DRM_MASTER` 或 `DRM_RENDER_ALLOW` 的事，能画但上不了屏则是 PRIME 那三个前提里缺了一个。
 
+## DRM 系列导航
+
+[显示软件栈](/posts/rk3588/display-stack/) · [对象边界](/posts/rk3588/drm-object-boundaries/) · [驱动与点屏](/posts/rk3588/drm-kms/) · [图层合成](/posts/rk3588/layer-blend/) · [Atomic 提交](/posts/rk3588/drm-atomic/) · [节点与权限](/posts/rk3588/drm-card-render/) · [屏幕撕裂](/posts/rk3588/tearing/) · [调试工具](/posts/rk3588/drm-debug-tools/) · [RV1126B 硬件](/posts/rk3588/rv1126b-display/)
+
 ## 参考资料
 
 - 原文：[Linux 多媒体进阶之旅（九十）：DRM 设备节点 card 与 render 如何分工？ — saltfish（微信公众号）](https://mp.weixin.qq.com/s/x_xVLXwv-9a0XrPo-lTILg)

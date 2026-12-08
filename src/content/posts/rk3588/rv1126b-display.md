@@ -110,6 +110,10 @@ DRM/VOP 阅读顺序：`rockchip_drm_drv.c`（主设备与组件组织）→ `ro
 
 这篇与站内[《DRM/KMS 精读》](/posts/rk3588/drm-kms/)（框架对象）、[《NV12 到 RGB888》](/posts/linux/nv12-rgb-color/)（颜色通道）、[《零拷贝精读》](/posts/rk3588/zero-copy/)（缓冲共享）三篇合起来，RK 显示链路的框架、颜色、内存、硬件四层就齐了。
 
+## DRM 系列导航
+
+[显示软件栈](/posts/rk3588/display-stack/) · [对象边界](/posts/rk3588/drm-object-boundaries/) · [驱动与点屏](/posts/rk3588/drm-kms/) · [图层合成](/posts/rk3588/layer-blend/) · [Atomic 提交](/posts/rk3588/drm-atomic/) · [节点与权限](/posts/rk3588/drm-card-render/) · [屏幕撕裂](/posts/rk3588/tearing/) · [调试工具](/posts/rk3588/drm-debug-tools/) · [RV1126B 硬件](/posts/rk3588/rv1126b-display/)
+
 ## 参考资料
 
 - 原文：[RV1126B 显示硬件全景：VOP、RGA、DSI 与 RGB 各管什么？ — txp@飞一样的成长（微信公众号）](https://mp.weixin.qq.com/s/_AmG6xJzssqyifvJGn10GA)

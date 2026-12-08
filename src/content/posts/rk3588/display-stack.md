@@ -226,6 +226,10 @@ drm_dev_alloc → drmm_mode_config_init → rockchip_drm_mode_config_init
 
 把站内五篇连起来读，显示链路就完整了：本篇是**地图**（谁在哪层）→ [DRM/KMS](/posts/rk3588/drm-kms/)（对象怎么组织）→ [硬件全景](/posts/rk3588/rv1126b-display/)（哪颗模块干什么）→ [图层合成](/posts/rk3588/layer-blend/)（参数怎么配）→ [撕裂](/posts/rk3588/tearing/)（时序怎么对）。再往下一层是[图像内存布局](/posts/linux/pixel-layout/)，往上一侧是应用怎么用。
 
+## DRM 系列导航
+
+[显示软件栈](/posts/rk3588/display-stack/) · [对象边界](/posts/rk3588/drm-object-boundaries/) · [驱动与点屏](/posts/rk3588/drm-kms/) · [图层合成](/posts/rk3588/layer-blend/) · [Atomic 提交](/posts/rk3588/drm-atomic/) · [节点与权限](/posts/rk3588/drm-card-render/) · [屏幕撕裂](/posts/rk3588/tearing/) · [调试工具](/posts/rk3588/drm-debug-tools/) · [RV1126B 硬件](/posts/rk3588/rv1126b-display/)
+
 ## 参考资料
 
 - 原文：[fbdev、DRM、KMS 与图形应用：Linux 显示软件栈怎样分层？ — txp@飞一样的成长（微信公众号）](https://mp.weixin.qq.com/s/CZjKfPXsXz0oCE6Ih2TaAw)

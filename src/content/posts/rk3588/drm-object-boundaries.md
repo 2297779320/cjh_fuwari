@@ -155,6 +155,10 @@ UV 那两行不能照抄 Y 的公式：色度有水平/垂直采样因子（`hsu
 
 最终以 `modetest` 枚举到的格式与属性、`rockchip_vop_reg.c` 的平台数据和 `vop_plane_atomic_check()` 的实际限制为准——**文档里的「应该支持」和板子上的「真的支持」，是两件事。**
 
+## DRM 系列导航
+
+[显示软件栈](/posts/rk3588/display-stack/) · [对象边界](/posts/rk3588/drm-object-boundaries/) · [驱动与点屏](/posts/rk3588/drm-kms/) · [图层合成](/posts/rk3588/layer-blend/) · [Atomic 提交](/posts/rk3588/drm-atomic/) · [节点与权限](/posts/rk3588/drm-card-render/) · [屏幕撕裂](/posts/rk3588/tearing/) · [调试工具](/posts/rk3588/drm-debug-tools/) · [RV1126B 硬件](/posts/rk3588/rv1126b-display/)
+
 ## 参考资料
 
 - 原文：[图解 DRM/KMS 对象：Framebuffer、Plane、CRTC 怎样配合？ — 飞一样的成长（微信公众号）](https://mp.weixin.qq.com/s/FSwc3gaC3p6fn3Ul_mLaJA)

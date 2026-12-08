@@ -27,14 +27,27 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 
 - [V4L2 视频编解码驱动精读](/posts/linux/v4l2-codec/)——M2M、Stateful/Stateless 与 Request API
 
+## DRM / KMS 显示系列
+
+从「屏幕上一片黑」到「图层为什么叠错」，这九篇按阅读顺序排：
+
+- [Linux 显示软件栈精读](/posts/rk3588/display-stack/)——先搞清 fbdev、DRM、KMS 与 Qt/Weston 各在哪一层
+- [DRM/KMS 对象边界精读](/posts/rk3588/drm-object-boundaries/)——Framebuffer 描述图像，Plane 描述显示，CRTC 组织输出
+- [Rockchip DRM/KMS 显示驱动精读](/posts/rk3588/drm-kms/)——驱动分层、Atomic 原理与设备树点屏
+- [DRM/KMS 图层合成精读](/posts/rk3588/layer-blend/)——zpos、Alpha、Blend Mode 与窗口硬限制
+- [DRM Atomic 精读](/posts/rk3588/drm-atomic/)——一次提交从应用到寄存器的四站，和 `swap_state` 那个坑
+- [DRM 的 card 与 render 节点](/posts/rk3588/drm-card-render/)——两套权限：谁能改屏幕，谁只能画图
+- [屏幕为什么撕裂](/posts/rk3588/tearing/)——扫描时序、Page Flip 与缓冲所有权
+- [RK3588 DRM 调试工具速查](/posts/rk3588/drm-debug-tools/)——modetest、drm_info、IGT 与内核侧三件
+- [RV1126B 显示硬件全景精读](/posts/rk3588/rv1126b-display/)——VOP、RGA、DSI 与 RGB 各管什么
+
+按问题找入口：**要点屏**从第 1、3 篇起；**画面错位/花屏**从第 2、4 篇起；**改了不生效**看第 5 篇；**权限报错**看第 6 篇；**黑屏不知道从哪查**直接跳第 8 篇。
+
+延伸：[Rockchip 零拷贝技术精读](/posts/rk3588/zero-copy/)——DMA-BUF 在 V4L2、MPP 与 DRM 之间的交接。
+
 ## Rockchip / 瑞芯微
 
 - [rk3588 使用笔记](/posts/rk3588/rk3588/)——平台烧录与调试备忘
-- [Linux 显示软件栈精读](/posts/rk3588/display-stack/)——fbdev、DRM、KMS 与 Qt/Weston/SDL 的分层地图
-- [Rockchip DRM/KMS 显示驱动精读](/posts/rk3588/drm-kms/)——KMS 对象模型与原子提交
-- [RV1126B 显示硬件全景精读](/posts/rk3588/rv1126b-display/)——VOP、RGA、DSI 与 RGB 各管什么
-- [DRM/KMS 图层合成精读](/posts/rk3588/layer-blend/)——zpos、Alpha、Blend Mode 与窗口硬限制
-- [屏幕为什么撕裂精读](/posts/rk3588/tearing/)——扫描时序、Page Flip 与缓冲所有权
 - [Rockchip 零拷贝技术精读](/posts/rk3588/zero-copy/)——DMA-BUF 对象链、导出导入与所有权状态机
 - [rk_libs 设计解析与复现指南](/posts/rk3588/rk-libs/)——链路式媒体中间件与从零复现
 - [编译支持 RK3568 硬编码的 ffmpeg](/posts/rk3588/ffmpeg-mpp/)——MPP 录屏实录
