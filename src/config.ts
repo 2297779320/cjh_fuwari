@@ -59,6 +59,11 @@ export const navBarConfig: NavBarConfig = {
 		LinkPreset.Archive,
 		LinkPreset.About,
 		{
+			name: "简历",
+			url: "resume/",
+			external: false,
+		},
+		{
 			name: "系列",
 			url: "posts/guide/series/",
 			external: false,

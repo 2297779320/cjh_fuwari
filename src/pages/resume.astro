@@ -1,0 +1,23 @@
+---
+
+import { getEntry, render } from "astro:content";
+import Markdown from "@components/misc/Markdown.astro";
+import MainGridLayout from "../layouts/MainGridLayout.astro";
+
+const resumePost = await getEntry("spec", "resume");
+
+if (!resumePost) {
+	throw new Error("Resume page content not found");
+}
+
+const { Content } = await render(resumePost);
+---
+<MainGridLayout title="简历" description="程佳豪 · Linux 嵌入式软件工程师 · 简历">
+    <div class="flex w-full rounded-[var(--radius-large)] overflow-hidden relative min-h-32">
+        <div class="card-base z-10 px-9 py-6 relative w-full " data-pagefind-body>
+            <Markdown class="mt-2">
+                <Content />
+            </Markdown>
+        </div>
+    </div>
+</MainGridLayout>
