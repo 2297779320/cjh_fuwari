@@ -149,6 +149,15 @@ int add_sample_fb(int drm_fd, uint32_t handle, uint32_t *fb_id)
 
 一个很有判别力的反例：实验 B 的正确 UV 起点是 80，**谎报成 48 时行距仍合法、对象也够大，驱动照样接受描述，取样却读错**。反过来，真实有效的 NV12 也可能在窗口检查时失败，因为送错了不接受 NV12 的窗口。定位时先记录失败发生在**导入、建 FB、TEST_ONLY、真实提交，还是已经出图之后**。
 
+判断「这块图能不能直接上这块 plane」，有一条固定顺序：
+
+1. `drmModeGetPlane()` 拿到该 plane 支持的 FourCC 列表，先看有没有你要的格式
+2. 读 plane 的 `IN_FORMATS` 属性——它按 Blob 存，用 `drmModeGetPropertyBlob()` 取出来，逐项看 FourCC 与 modifier 的**配对**，而不是两列各扫一眼
+3. 用 `DRM_CAP_ADDFB2_MODIFIERS` 确认驱动支持显式 modifier；不支持就只能退回 `drmModeAddFB2()` 那条不带 modifier 的路径
+4. 三项都对上，才按真实 pitch/offset 建 FB，再走 TEST_ONLY
+
+**顺序不能反。** 先建 FB 再去查能力，等于先下单再问有没有货。RK3588 上解码器出线性 NV12、而目标窗口只吃 RGB 时，能选的路只有两条：换一个支持 NV12 的窗口，或者用 libswscale 转成 RGB 再提交——后者是实打实的一次整帧搬运，零拷贝就此中断。
+
 ## 八、RV1126B 把这些字段写进 VOP
 
 按官方 `develop-6.1` 提交 `77168c8d` 读源码：`rockchip_vop_reg.c` 里从 `rv1126b_vop.win` 找到复用的 `rv1126_vop_win_data`——**Win0 是 overlay，格式表 `formats_win_full` 含 NV12；Win2 是 primary，`formats_win_lite` 列的是 RGB 家族**。做摄像头直显，抢到空闲 plane 还不够，必须看这个 plane 能取什么格式。
