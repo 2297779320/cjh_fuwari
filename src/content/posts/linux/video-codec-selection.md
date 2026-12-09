@@ -119,6 +119,10 @@ H.264 用 16×16 宏块打下全端通吃的江山；H.265 用 64×64 CTU 拿下
 
 选型时先问三句：**终端解不解得动？编码端算不算得起？法务敢不敢签字？**三句都过了，再谈省多少带宽。
 
+## 视频数据面导航
+
+[编码选型](/posts/linux/video-codec-selection/) · [封装选型](/posts/linux/media-container-selection/) · [并行与切片](/posts/linux/slice-threading/) · [RK3568 硬编](/posts/rk3588/ffmpeg-mpp/)
+
 ## 参考资料
 
 - 原文：[视频编码格式到底怎么选，一篇全讲透：H.264、H.265、AV1、VP9、H.266 — 车神卡小西（微信公众号）](https://mp.weixin.qq.com/s/ooxWuT_Vw587mdHdvhP01w)

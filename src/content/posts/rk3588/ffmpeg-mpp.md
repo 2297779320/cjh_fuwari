@@ -162,6 +162,10 @@ ps ax | grep ffmpeg
 
 整套流程三个编译单元各司其职：libdrm 提供 DRM 用户态支持，MPP 提供 VPU 编码能力，ffmpeg-rockchip 把两者包装成 `hevc_rkmpp` 编码器。踩坑点集中在两处：meson/ninja 版本要够新，以及三步统一走 `$SYSROOT` 约定——只要这两点立住，后面基本一次通过。
 
+## 视频数据面导航
+
+[编码选型](/posts/linux/video-codec-selection/) · [封装选型](/posts/linux/media-container-selection/) · [并行与切片](/posts/linux/slice-threading/) · [RK3568 硬编](/posts/rk3588/ffmpeg-mpp/)
+
 ## 参考资料
 
 - 原文：[编译支持RK3568芯片mpp硬编码的ffmpeg — YouShun@You菜You爱玩（微信公众号）](https://mp.weixin.qq.com/s/7OEtsNcQHVOPZuSSKzgpfw)

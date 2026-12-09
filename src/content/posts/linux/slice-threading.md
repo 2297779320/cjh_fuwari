@@ -152,6 +152,10 @@ for each slice:
 
 前者解决「一帧算得慢」，后者解决「一路编不动」。**名字一样，层次差着一层，选错方向就会在两个层面之间反复调参而不得其解。**
 
+## 视频数据面导航
+
+[编码选型](/posts/linux/video-codec-selection/) · [封装选型](/posts/linux/media-container-selection/) · [并行与切片](/posts/linux/slice-threading/) · [RK3568 硬编](/posts/rk3588/ffmpeg-mpp/)
+
 ## 参考资料
 
 - 原文：[Linux 多媒体进阶之旅（八十二）：FFmpeg 解码线程 Frame vs Slice 模式 — saltfish（微信公众号）](https://mp.weixin.qq.com/s/lDh2RdlE0Qg7sfkMmls-BQ)

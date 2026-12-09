@@ -100,6 +100,10 @@ WebM 是 Google 基于 Matroska 裁出的网页子集，只收 VP8/VP9/AV1 + Opu
 
 选型时先问自己两个问题：这台设备会不会被突然断电？这个文件要不要被随机拖动？答案基本就定了。
 
+## 视频数据面导航
+
+[编码选型](/posts/linux/video-codec-selection/) · [封装选型](/posts/linux/media-container-selection/) · [并行与切片](/posts/linux/slice-threading/) · [RK3568 硬编](/posts/rk3588/ffmpeg-mpp/)
+
 ## 参考资料
 
 - 原文：[音视频封装容器到底怎么选，一篇全讲透：MP4、fMP4、FLV、MPEG-TS、MKV — 车神卡小西（微信公众号）](https://mp.weixin.qq.com/s/P75Q3OWbGpEr6ukXgAdh6Q)
