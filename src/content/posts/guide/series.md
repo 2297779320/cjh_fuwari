@@ -56,13 +56,15 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 - [从 NV12 到 RGB888：视频颜色表示精读](/posts/linux/nv12-rgb-color/)——矩阵、量程、寻址与字节序
 - [图像在内存里怎样排列精读](/posts/linux/pixel-layout/)——FourCC、Pitch、Offset 与 Modifier
 
-## 视频数据面：编码、封装与并行
+## 视频数据面：编码、封装、并行与传输
 
-像素从采集到落盘要过三道关：**怎么压、装进什么、算力怎么分**。这四篇按这条链路排：
+像素从采集到落盘、再到送出去要过四道关：**怎么压、装进什么、算力怎么分、怎么送**。这六篇按这条链路排：
 
 - [五种视频编码怎么选](/posts/linux/video-codec-selection/)——H.264/H.265/VP9/AV1/H.266 的块划分、算力账本与硬解覆盖率
 - [五种音视频封装容器怎么选](/posts/linux/media-container-selection/)——moov 死穴、188 字节自同步包、分片与抗断电
 - [两个 slice 不是一回事](/posts/linux/slice-threading/)——FFmpeg 的 Frame/Slice 线程，与应用层把一帧切成 N 路编码
+- [MP4 里的 H.265 怎么变成 Annex B](/posts/linux/hevc-mp4toannexb/)——长度前缀换起始码，一次不动像素的格式改写
+- [RTSP 推拉流精读](/posts/linux/rtsp-rtp/)——控制面 RTSP、数据面 RTP，以及时间戳换算
 - [编译支持 RK3568 硬编码的 ffmpeg](/posts/rk3588/ffmpeg-mpp/)——MPP 录屏实录，硬编怎么真正跑起来
 
 再往下就进驱动层了：[V4L2 视频编解码驱动精读](/posts/linux/v4l2-codec/) 讲 M2M 与 Stateful/Stateless，[Rockchip 零拷贝技术精读](/posts/rk3588/zero-copy/) 讲 DMA-BUF 在采集、编码、显示之间怎么交接。
