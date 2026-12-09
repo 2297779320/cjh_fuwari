@@ -58,13 +58,14 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 
 ## 视频数据面：编码、封装、并行与传输
 
-像素从采集到落盘、再到送出去要过四道关：**怎么压、装进什么、算力怎么分、怎么送**。这六篇按这条链路排：
+像素从采集到落盘、再到送出去要过四道关：**怎么压、装进什么、算力怎么分、怎么送**。这七篇按这条链路排：
 
 - [五种视频编码怎么选](/posts/linux/video-codec-selection/)——H.264/H.265/VP9/AV1/H.266 的块划分、算力账本与硬解覆盖率
 - [五种音视频封装容器怎么选](/posts/linux/media-container-selection/)——moov 死穴、188 字节自同步包、分片与抗断电
 - [两个 slice 不是一回事](/posts/linux/slice-threading/)——FFmpeg 的 Frame/Slice 线程，与应用层把一帧切成 N 路编码
 - [MP4 里的 H.265 怎么变成 Annex B](/posts/linux/hevc-mp4toannexb/)——长度前缀换起始码，一次不动像素的格式改写
 - [RTSP 推拉流精读](/posts/linux/rtsp-rtp/)——控制面 RTSP、数据面 RTP，以及时间戳换算
+- [RTP 精读：包怎么装，丢了怎么办](/posts/linux/rtp/)——四种打包、RTCP 反馈、弱网四板斧与 TWCC
 - [编译支持 RK3568 硬编码的 ffmpeg](/posts/rk3588/ffmpeg-mpp/)——MPP 录屏实录，硬编怎么真正跑起来
 
 再往下就进驱动层了：[V4L2 视频编解码驱动精读](/posts/linux/v4l2-codec/) 讲 M2M 与 Stateful/Stateless，[Rockchip 零拷贝技术精读](/posts/rk3588/zero-copy/) 讲 DMA-BUF 在采集、编码、显示之间怎么交接。
@@ -117,10 +118,12 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 
 ## AI Agent 原理与面试
 
-同一场腾讯游戏安全后台一面的复盘，按「AI 应用侧」与「系统基础侧」拆成两篇，互为上下篇：
+两组面试复盘都按主题拆开：腾讯一面分「AI 应用侧」与「系统基础侧」，华为一面分「Agent」与「Java / 算法」。
 
 - [Agent 与大模型推理 11 问](/posts/ai/agent-llm-interview-11/)——Agent Loop 五步闭环、工具为何在模型外执行、Prefill/Decode 两阶段、采样参数、QKV 与 KV Cache 的显存账、规则层路由与 Harness 消融实验
 - [进程、解释器与 Web 框架 6 问](/posts/linux/os-web-framework-6/)——fork + execve 四步、脚本与解释器的关系、JVM 的解释与 JIT 混合、FastAPI 的异步与流式、DispatcherServlet 六关、注解加反射的路由分发
+- [华为 AI 应用岗：Agent 五问](/posts/ai/huawei-agent-interview-5/)——Agent 四模块、时效性三链路、幻觉两道防线、Prompt 之外的五块手段
+- [华为 AI 应用岗：Java 与手撕四问](/posts/ai/huawei-java-interview-4/)——Collection 选型、Crash 四步排查、K-Median 边界、`Math.max` 左指针
 
 ## 安全工具
 

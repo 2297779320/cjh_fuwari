@@ -243,6 +243,10 @@ public class OrderController {
 
 Agent 能力是当下的加分项，操作系统与后端基础是长期的底盘。两条腿走路，才站得稳。
 
+## 面试系列导航
+
+[Agent 与大模型推理 11 问](/posts/ai/agent-llm-interview-11/) · [进程、解释器与 Web 框架 6 问](/posts/linux/os-web-framework-6/) · [华为 AI 应用岗：Agent 五问](/posts/ai/huawei-agent-interview-5/) · [华为 AI 应用岗：Java 与手撕四问](/posts/ai/huawei-java-interview-4/)
+
 ## 参考资料
 
 - 原文：[被腾讯干碎，已跪在 Agent 一面！](https://mp.weixin.qq.com/s/UDfVvvwrjNjnuYgKVTKqbg)（小林面试笔记）

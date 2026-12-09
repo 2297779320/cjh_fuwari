@@ -255,6 +255,10 @@ Harness 原意是马具：缰绳、鞍具、仪表盘。套在大模型外围，
 
 前十一问全程围绕大模型，后六问突然回到 fork/execve、解释器、JVM、Spring 的路由表——这不是跑题，是在确认你的基础盘。下篇：[进程、解释器与 Web 框架 6 问](/posts/linux/os-web-framework-6/)。
 
+## 面试系列导航
+
+[Agent 与大模型推理 11 问](/posts/ai/agent-llm-interview-11/) · [进程、解释器与 Web 框架 6 问](/posts/linux/os-web-framework-6/) · [华为 AI 应用岗：Agent 五问](/posts/ai/huawei-agent-interview-5/) · [华为 AI 应用岗：Java 与手撕四问](/posts/ai/huawei-java-interview-4/)
+
 ## 参考资料
 
 - 原文：[被腾讯干碎，已跪在 Agent 一面！](https://mp.weixin.qq.com/s/UDfVvvwrjNjnuYgKVTKqbg)（小林面试笔记）
