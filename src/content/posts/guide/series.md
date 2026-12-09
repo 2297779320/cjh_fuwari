@@ -50,12 +50,22 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 - [rk3588 使用笔记](/posts/rk3588/rk3588/)——平台烧录与调试备忘
 - [Rockchip 零拷贝技术精读](/posts/rk3588/zero-copy/)——DMA-BUF 对象链、导出导入与所有权状态机
 - [rk_libs 设计解析与复现指南](/posts/rk3588/rk-libs/)——链路式媒体中间件与从零复现
-- [编译支持 RK3568 硬编码的 ffmpeg](/posts/rk3588/ffmpeg-mpp/)——MPP 录屏实录
 
 ## 显示与颜色（跨平台）
 
 - [从 NV12 到 RGB888：视频颜色表示精读](/posts/linux/nv12-rgb-color/)——矩阵、量程、寻址与字节序
 - [图像在内存里怎样排列精读](/posts/linux/pixel-layout/)——FourCC、Pitch、Offset 与 Modifier
+
+## 视频数据面：编码、封装与并行
+
+像素从采集到落盘要过三道关：**怎么压、装进什么、算力怎么分**。这四篇按这条链路排：
+
+- [五种视频编码怎么选](/posts/linux/video-codec-selection/)——H.264/H.265/VP9/AV1/H.266 的块划分、算力账本与硬解覆盖率
+- [五种音视频封装容器怎么选](/posts/linux/media-container-selection/)——moov 死穴、188 字节自同步包、分片与抗断电
+- [两个 slice 不是一回事](/posts/linux/slice-threading/)——FFmpeg 的 Frame/Slice 线程，与应用层把一帧切成 N 路编码
+- [编译支持 RK3568 硬编码的 ffmpeg](/posts/rk3588/ffmpeg-mpp/)——MPP 录屏实录，硬编怎么真正跑起来
+
+再往下就进驱动层了：[V4L2 视频编解码驱动精读](/posts/linux/v4l2-codec/) 讲 M2M 与 Stateful/Stateless，[Rockchip 零拷贝技术精读](/posts/rk3588/zero-copy/) 讲 DMA-BUF 在采集、编码、显示之间怎么交接。
 
 ## 内核基础设施
 
