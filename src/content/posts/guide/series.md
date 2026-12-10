@@ -58,7 +58,7 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 
 ## 视频数据面：编码、封装、并行与传输
 
-像素从采集到落盘、再到送出去要过四道关：**怎么压、装进什么、算力怎么分、怎么送**。这七篇按这条链路排：
+像素从采集到落盘、再到送出去要过四道关：**怎么压、装进什么、算力怎么分、怎么送**。这八篇按这条链路排：
 
 - [五种视频编码怎么选](/posts/linux/video-codec-selection/)——H.264/H.265/VP9/AV1/H.266 的块划分、算力账本与硬解覆盖率
 - [五种音视频封装容器怎么选](/posts/linux/media-container-selection/)——moov 死穴、188 字节自同步包、分片与抗断电
@@ -66,6 +66,7 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 - [MP4 里的 H.265 怎么变成 Annex B](/posts/linux/hevc-mp4toannexb/)——长度前缀换起始码，一次不动像素的格式改写
 - [RTSP 推拉流精读](/posts/linux/rtsp-rtp/)——控制面 RTSP、数据面 RTP，以及时间戳换算
 - [RTP 精读：包怎么装，丢了怎么办](/posts/linux/rtp/)——四种打包、RTCP 反馈、弱网四板斧与 TWCC
+- [FFmpeg 录制音视频同步](/posts/linux/record-av-sync/)——V4L2/ALSA 采集时间、统一 T0、PTS/DTS 与时间基转换
 - [编译支持 RK3568 硬编码的 ffmpeg](/posts/rk3588/ffmpeg-mpp/)——MPP 录屏实录，硬编怎么真正跑起来
 
 再往下就进驱动层了：[V4L2 视频编解码驱动精读](/posts/linux/v4l2-codec/) 讲 M2M 与 Stateful/Stateless，[Rockchip 零拷贝技术精读](/posts/rk3588/zero-copy/) 讲 DMA-BUF 在采集、编码、显示之间怎么交接。
