@@ -79,15 +79,15 @@ export const navBarConfig: NavBarConfig = {
 			external: false, // Show an external link icon and will open in a new tab
 		},
 		{
-			name: "友链",
-			url: "https://www.loliapi.com/",
-			external: true, // Show an external link icon and will open in a new tab
-		},
-		{
 			name: "其他",
 			url: "/content/",
 			children: [
 				// LinkPreset.Images, // 如果没有lsky.pro图床，则注释掉 https://docs.lsky.pro/archive/free/v2/
+				{
+					name: "友链",
+					url: "https://www.loliapi.com/",
+					external: true, // Show an external link icon and will open in a new tab
+				},
 				{
 					name: "网站监控",
 					url: "https://stats.uptimerobot.com/f3bIMzwfwF",
