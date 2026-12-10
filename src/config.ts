@@ -64,6 +64,11 @@ export const navBarConfig: NavBarConfig = {
 			external: false,
 		},
 		{
+			name: "星标项目",
+			url: "stars/",
+			external: false,
+		},
+		{
 			name: "系列",
 			url: "posts/guide/series/",
 			external: false,
