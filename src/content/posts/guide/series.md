@@ -58,7 +58,7 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 
 ## 视频数据面：编码、封装、并行与传输
 
-像素从采集到落盘、再到送出去要过四道关：**怎么压、装进什么、算力怎么分、怎么送**。这九篇按这条链路排：
+像素从采集到落盘、再到送出去要过四道关：**怎么压、装进什么、算力怎么分、怎么送**。这十篇按这条链路排：
 
 - [五种视频编码怎么选](/posts/linux/video-codec-selection/)——H.264/H.265/VP9/AV1/H.266 的块划分、算力账本与硬解覆盖率
 - [五种音视频封装容器怎么选](/posts/linux/media-container-selection/)——moov 死穴、188 字节自同步包、分片与抗断电
@@ -67,6 +67,7 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 - [RTMP 协议精读](/posts/linux/rtmp-protocol/)——TCP、AMF、Message/Chunk 两层抽象与 FLV Tag Body
 - [RTSP 推拉流精读](/posts/linux/rtsp-rtp/)——控制面 RTSP、数据面 RTP，以及时间戳换算
 - [RTP 精读：包怎么装，丢了怎么办](/posts/linux/rtp/)——四种打包、RTCP 反馈、弱网四板斧与 TWCC
+- [WebRTC 丢包语义精读](/posts/linux/webrtc-packet-loss/)——丢失/乱序/重复/晚到的定义、序列回绕、RTCP 统计与 getStats
 - [FFmpeg 录制音视频同步](/posts/linux/record-av-sync/)——V4L2/ALSA 采集时间、统一 T0、PTS/DTS 与时间基转换
 - [编译支持 RK3568 硬编码的 ffmpeg](/posts/rk3588/ffmpeg-mpp/)——MPP 录屏实录，硬编怎么真正跑起来
 
