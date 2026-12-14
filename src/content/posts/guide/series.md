@@ -126,6 +126,8 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 - [进程、解释器与 Web 框架 6 问](/posts/linux/os-web-framework-6/)——fork + execve 四步、脚本与解释器的关系、JVM 的解释与 JIT 混合、FastAPI 的异步与流式、DispatcherServlet 六关、注解加反射的路由分发
 - [华为 AI 应用岗：Agent 五问](/posts/ai/huawei-agent-interview-5/)——Agent 四模块、时效性三链路、幻觉两道防线、Prompt 之外的五块手段
 - [华为 AI 应用岗：Java 与手撕四问](/posts/ai/huawei-java-interview-4/)——Collection 选型、Crash 四步排查、K-Median 边界、`Math.max` 左指针
+- [字节社招：Agent 架构七问](/posts/ai/bytedance-agent-architecture-7/)——六阶段链路、Agent Loop 状态与红线、Message 协议、Harness、Memory、上下文压缩、RAG 双链路
+- [字节社招：工具与排障十问](/posts/ai/bytedance-agent-engineering-10/)——工具四道防线、取消副作用、慢任务 Trace、分布式锁、公平 Benchmark、接雨水
 
 ## 安全工具
 
