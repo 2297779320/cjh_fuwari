@@ -1,6 +1,6 @@
 # GitHub 星标项目
 
-截至 2026 年 12 月共 120 个项目，按主题分为八类。说明以仓库自带描述为底稿浓缩，不替项目编造功能；原仓库无描述的已注明。
+截至 2026 年 12 月共 122 个项目，按主题分为八类。说明以仓库自带描述为底稿浓缩，不替项目编造功能；原仓库无描述的已注明。
 
 三点说明：
 
@@ -64,7 +64,7 @@
 
 ## 提示词与内容创作
 
-图像 / 视频提示词库与 AI 创作工具，共 20 个。
+图像 / 视频提示词库与 AI 创作工具，共 21 个。
 
 | 项目 | 一句话说明 | 语言 | Star |
 | --- | --- | --- | --- |
@@ -88,6 +88,8 @@
 | [wuyoscar/GPT-Image2-Skill](https://github.com/wuyoscar/GPT-Image2-Skill) | GPT Image 2 提示词图库与 Skill | Python | 6.3k |
 | [JefferyHcool/BiliNote](https://github.com/JefferyHcool/BiliNote) | AI 视频笔记生成工具 | Python | 7.9k |
 | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | 用 React 编程式生成视频 | TypeScript | 78.7k |
+
+| [lingdongbudong/Comfyui-K2-Editorial](https://github.com/lingdongbudong/Comfyui-K2-Editorial) | ComfyUI 节点：Krea2 长文提示词自动装配，纯本地生成提示词 | Python | 213 |
 
 ## 嵌入式与硬件
 
@@ -172,7 +174,7 @@
 
 ## 资料索引与博客
 
-教程、面试资料与博客模板，共 7 个。
+教程、面试资料与博客模板，共 8 个。
 
 | 项目 | 一句话说明 | 语言 | Star |
 | --- | --- | --- | --- |
@@ -183,6 +185,8 @@
 | [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | 《深入理解 AI Agent》全书开源仓库 | Python | 61.2k |
 | [0voice/audio_video_streaming](https://github.com/0voice/audio_video_streaming) | 音视频流媒体资料合集，500 余篇 | — | 6.3k |
 | [ZyPLJ/fuwai_zyplj](https://github.com/ZyPLJ/fuwai_zyplj) | 基于 fuwari 修改的个人博客模板 | Astro | 11 |
+
+| [poteto/hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) | 收录招聘流程不含白板面试的公司清单 | JavaScript | 54.1k |
 
 ## 关于这页
 
