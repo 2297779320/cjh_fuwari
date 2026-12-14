@@ -23,6 +23,8 @@ lang: 'zh-CN'
 
 一句话版本：**Framebuffer 描述图像，Plane 描述图像的显示方式，CRTC 组织显示管线并输出画面。**
 
+把输出侧两个对象也算进来，分工就完整了：**Framebuffer 解决「显示什么」，Plane 解决「显示在哪里」，CRTC 解决「如何组织画面、何时刷新」，Encoder 与 Connector 解决「通过哪条路径、输出到哪个显示端」。**
+
 三者是软件抽象，不是三块各自独立的硬件。对 RV1126B 来说，Rockchip 的 VOP 驱动负责把它们翻译成硬件窗口、地址、格式、位置、图层顺序和时序寄存器。
 
 **关键的一点：它们之间不是嵌套关系。** Framebuffer 不被 Plane 包含，Plane 也不被 CRTC 包含；真正的关联保存在 `drm_plane_state`（这个图层这次用哪个 FB、挂哪个 CRTC）和 `drm_crtc_state`（这个管线这次用什么模式）里。所以 Atomic KMS 下用户空间改的从来不是寄存器，而是这些 State。
@@ -162,4 +164,5 @@ UV 那两行不能照抄 Y 的公式：色度有水平/垂直采样因子（`hsu
 ## 参考资料
 
 - 原文：[图解 DRM/KMS 对象：Framebuffer、Plane、CRTC 怎样配合？ — 飞一样的成长（微信公众号）](https://mp.weixin.qq.com/s/FSwc3gaC3p6fn3Ul_mLaJA)
+- 延伸阅读：[DRM/KMS 五大核心对象如何分工？ — saltfish（微信公众号）](https://mp.weixin.qq.com/s/LCntvYeKVRCct3XYAH877g)——五个对象的职责概述，其中输出侧分工已并入本文第一节
 - 站内相关：[《Rockchip DRM/KMS 显示驱动精读》](/posts/rk3588/drm-kms/)、[《DRM/KMS 图层合成精读》](/posts/rk3588/layer-blend/)
