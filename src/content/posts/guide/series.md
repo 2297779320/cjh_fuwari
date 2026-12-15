@@ -77,6 +77,7 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 
 - [Linux DMA 驱动框架精读](/posts/linux/dma-framework/)——DMA Mapping / DMAEngine / DMA-BUF 的职责边界
 - [mmap 内存映射精读](/posts/linux/mmap/)——文件、共享内存、匿名内存的统一
+- [嵌入式 OTA 精读](/posts/linux/embedded-ota/)——Flash 浮栅、Bootloader 跳转、A/B 原子提交与验签防降级
 
 ## 音频
 
