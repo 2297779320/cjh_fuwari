@@ -84,6 +84,7 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 - [ALSA/TinyALSA 与内核音频驱动精读](/posts/linux/alsa-tinyalsa-asoc/)——ASoC 三层、DAPM 与 DMA 环形缓冲
 - [嵌入式音频对讲技术精读](/posts/audio/intercom/)——选型、AEC、RTP/WebRTC 与弱网
 - [音频开发（备忘录）](/posts/linux/alsa/)——ALSA-lib 用户态基础
+- [ALSA 设备模型精读](/posts/linux/alsa-device-model/)——Card/Device/Subdevice 枚举、hw 设备名与按 Card ID 稳定定位
 
 ## 嵌入式开发
 
