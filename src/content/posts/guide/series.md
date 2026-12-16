@@ -1,7 +1,7 @@
 ---
 title: 系列索引：全部精读笔记的导航
 published: 2026-11-26
-description: '按主题系列组织的全站文章索引：V4L2/摄像头、Rockchip/瑞芯微、显示与颜色、内核基础设施、音频、嵌入式开发、AI Agent 平台、AI 编程方法论、安全工具与边缘 AI。'
+description: '按主题系列组织的全站文章索引：V4L2/摄像头、DRM/KMS、Rockchip/瑞芯微、视频数据面、显示与颜色、内核基础设施、音频、嵌入式开发、大模型基础、AI Agent 平台与面试、AI 编程方法论、安全工具与边缘 AI。'
 image: 'https://www.dmoe.cc/random.php?p=6b9c3e47'
 tags: [索引, 导航]
 category: '索引'
@@ -22,9 +22,12 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 - [V4L2 Media Request 精读](/posts/linux/media-request/)（第十五篇）——把一帧图像和它的参数绑在一起
 - [V4L2 设备组织精读](/posts/linux/v4l2-device/)（第十六篇）——v4l2_device 怎样把一套设备串起来
 - [V4L2 Media Controller 精读](/posts/linux/media-controller/)（第二十篇）——Entity / Pad / Link 怎样描述一条链路
+- [V4L2 摄像头移植精读](/posts/linux/v4l2-camera-porting/)——从硬件确认、subdev 驱动到设备树与出图验证的六阶段路线
 
 同域精读：
 
+- [V4L2 视频采集完整流程](/posts/linux/v4l2/)——open / S_FMT / REQBUFS / mmap / QBUF / DQBUF 的应用层闭环
+- [V4L2 subdev 精读](/posts/linux/v4l2-subdev/)——Sensor 等子设备怎样接入媒体管线
 - [V4L2 视频编解码驱动精读](/posts/linux/v4l2-codec/)——M2M、Stateful/Stateless 与 Request API
 
 ## DRM / KMS 显示系列
@@ -43,7 +46,7 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 
 按问题找入口：**要点屏**从第 1、3 篇起；**画面错位/花屏**从第 2、4 篇起；**改了不生效**看第 5 篇；**权限报错**看第 6 篇；**黑屏不知道从哪查**直接跳第 8 篇。
 
-延伸：[Rockchip 零拷贝技术精读](/posts/rk3588/zero-copy/)——DMA-BUF 在 V4L2、MPP 与 DRM 之间的交接。
+延伸：[Rockchip 零拷贝技术精读](/posts/rk3588/zero-copy/)——DMA-BUF 在 V4L2、MPP 与 DRM 之间的交接；[点亮一块屏](/posts/linux/display-touch-bringup/)——时序、DSI 通道、上电顺序与触摸链路。
 
 ## Rockchip / 瑞芯微
 
@@ -55,6 +58,7 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 
 - [从 NV12 到 RGB888：视频颜色表示精读](/posts/linux/nv12-rgb-color/)——矩阵、量程、寻址与字节序
 - [图像在内存里怎样排列精读](/posts/linux/pixel-layout/)——FourCC、Pitch、Offset 与 Modifier
+- [YUV 格式速查](/posts/linux/yuv-formats/)——4:2:0 的三个数字、八种格式与 NV12 / NV16 的差别
 
 ## 视频数据面：编码、封装、并行与传输
 
@@ -71,13 +75,14 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 - [FFmpeg 录制音视频同步](/posts/linux/record-av-sync/)——V4L2/ALSA 采集时间、统一 T0、PTS/DTS 与时间基转换
 - [编译支持 RK3568 硬编码的 ffmpeg](/posts/rk3588/ffmpeg-mpp/)——MPP 录屏实录，硬编怎么真正跑起来
 
-再往下就进驱动层了：[V4L2 视频编解码驱动精读](/posts/linux/v4l2-codec/) 讲 M2M 与 Stateful/Stateless，[Rockchip 零拷贝技术精读](/posts/rk3588/zero-copy/) 讲 DMA-BUF 在采集、编码、显示之间怎么交接。
+再往下就进驱动层了：[V4L2 视频编解码驱动精读](/posts/linux/v4l2-codec/) 讲 M2M 与 Stateful/Stateless，[Rockchip 零拷贝技术精读](/posts/rk3588/zero-copy/) 讲 DMA-BUF 在采集、编码、显示之间怎么交接；[TS 流](/posts/collection/ts/) 补上广播封装这一支。
 
 ## 内核基础设施
 
 - [Linux DMA 驱动框架精读](/posts/linux/dma-framework/)——DMA Mapping / DMAEngine / DMA-BUF 的职责边界
 - [mmap 内存映射精读](/posts/linux/mmap/)——文件、共享内存、匿名内存的统一
 - [嵌入式 OTA 精读](/posts/linux/embedded-ota/)——Flash 浮栅、Bootloader 跳转、A/B 原子提交与验签防降级
+- [DMA 地址与 Cache 一致性精读](/posts/linux/dma-address-cache/)——什么时候必须做 cache 维护
 
 ## 音频
 
@@ -88,12 +93,29 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 
 ## 嵌入式开发
 
+**通用方法**
+
 - [回调函数与钩子函数精读](/posts/rt/callback-vs-hook/)——关系 vs 位置，接口设计的两把尺子
 - [CMake 交叉编译构建系统精读](/posts/rt/cmake-cross-compile/)——工具链文件、target_* 与产物生成
 - [C 语言去样板代码十技巧精读](/posts/rt/c-tips/)——指定初始化器、X-Macro 与链接段自注册
 - [嵌入式私有 SDK 设计模式精读](/posts/rt/sdk-design-patterns/)——两个边界、ops 表、注册表与观察者
 - [嵌入式 Linux 启动流程精读](/posts/linux/boot-flow/)——BootROM 到 init 的逐级排查
 - [从零编译 RK3588](/posts/rk3588/build-from-scratch/)——BSP 5.10、设备树、RKFW 打包与 RKDevTool 刷机
+- [软件开发架构](/posts/linux/set/)——从集合与结构看软件组织
+- [myCommon 嵌入式 C 框架：一次完整的代码审查与修复实践](/posts/myCommon/code-review-and-fix/)
+- [libusb 驱动与应用](/posts/driver/libusb/)
+
+**平台笔记**
+
+- [gkv6525 使用踩坑记录](/posts/gkv6525/gkv6525使用踩坑记录/)
+- [学习如何搭建 HI3521 编译环境](/posts/linux/学习如何搭建HI3521编译环境/)
+- [学习如何搭建 HI3791 编译环境](/posts/linux/学习如何搭建HI3791编译环境/)
+
+## 大模型基础
+
+- [大模型选型：四个约束、两个阵营与 Model Routing](/posts/ai/llm-model-selection/)——先认清约束，再谈模型
+- [大模型评测指标](/posts/ai/llm-evaluation-metrics/)——五类 Benchmark、数据污染与业务测试集
+- [大模型后训练：SFT、RLHF、DPO](/posts/ai/post-training-sft-rlhf-dpo/)——三种训练信号与选型依据
 
 ## AI Agent 平台
 
@@ -116,15 +138,17 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 - [Claude Code 应用与实践精读](/posts/ai/claude-code-playbook/)
 - [Octop 托管 CodeBuddy 精读](/posts/ai/octop-codebuddy/)——7×24 在线的 AI 程序员
 - [Voltip 项目精读](/posts/ai/voltip/)——跨四端语音听写的架构
+- [电商智能客服架构拆解](/posts/ai/ecommerce-agent-architecture/)——意图分流、RAG 闸门与数据飞轮
 
 ## AI 编程方法论
 
 - [Vibe Coding 与 Spec 驱动开发精读](/posts/ai/vibe-vs-spec/)——三层词义澄清、spec/plan/tasks 三份文档、Spec Kit 与 OpenSpec 工作流
 - [AI 生成的测试怎样才算覆盖了业务](/posts/ai/ai-test-coverage/)——规则推导场景、Oracle 独立性、对应表与变异测试
+- [土豆姐提示词整理](/posts/ai/poteto-prompts/)——八条模式与「妄想 + 实证」
 
 ## AI Agent 原理与面试
 
-两组面试复盘都按主题拆开：腾讯一面分「AI 应用侧」与「系统基础侧」，华为一面分「Agent」与「Java / 算法」。
+三组面试复盘都按主题拆开：腾讯一面分「AI 应用侧」与「系统基础侧」，华为一面分「Agent」与「Java / 算法」，字节社招一面分「Agent 架构」与「工具 / 排障」。
 
 - [Agent 与大模型推理 11 问](/posts/ai/agent-llm-interview-11/)——Agent Loop 五步闭环、工具为何在模型外执行、Prefill/Decode 两阶段、采样参数、QKV 与 KV Cache 的显存账、规则层路由与 Harness 消融实验
 - [进程、解释器与 Web 框架 6 问](/posts/linux/os-web-framework-6/)——fork + execve 四步、脚本与解释器的关系、JVM 的解释与 JIT 混合、FastAPI 的异步与流式、DispatcherServlet 六关、注解加反射的路由分发
