@@ -117,6 +117,7 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 - [大模型选型：四个约束、两个阵营与 Model Routing](/posts/ai/llm-model-selection/)——先认清约束，再谈模型
 - [大模型评测指标](/posts/ai/llm-evaluation-metrics/)——五类 Benchmark、数据污染与业务测试集
 - [大模型后训练：SFT、RLHF、DPO](/posts/ai/post-training-sft-rlhf-dpo/)——三种训练信号与选型依据
+- [从黄金集到可行域矩阵](/posts/ai/llm-eval-selection-review/)——评测 / 选型 / 部署的进阶评审，含 CV84X6 可行域与避坑
 
 ## AI Agent 平台
 

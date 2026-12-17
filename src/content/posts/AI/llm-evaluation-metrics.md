@@ -76,4 +76,5 @@ lang: 'zh-CN'
 ## 参考资料
 
 - 原文：[21. 大模型能力评测指标有哪些？ — 小林面试笔记](https://xiaolinnote.com/ai/llm/evaluation_metrics.html)
+- 进阶阅读：[从黄金集到可行域矩阵](/posts/ai/llm-eval-selection-review/)——黄金集四性质、三层判分与错误预算反推
 - 站内相关：[Agent 与大模型推理 11 问](/posts/ai/agent-llm-interview-11/)

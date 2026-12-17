@@ -85,4 +85,5 @@ lang: 'zh-CN'
 ## 参考资料
 
 - 原文：[22. 对比使用过哪些主流大模型？你们项目中最终选用了哪个模型？为什么？ — 小林面试笔记](https://xiaolinnote.com/ai/llm/model_selection.html)
+- 进阶阅读：[从黄金集到可行域矩阵](/posts/ai/llm-eval-selection-review/)——三道门、四维加权与 CV84X6 可行域
 - 站内相关：[大模型评测指标：五类 Benchmark、数据污染与业务测试集](/posts/ai/llm-evaluation-metrics/)、[Agent 与大模型推理 11 问](/posts/ai/agent-llm-interview-11/)
