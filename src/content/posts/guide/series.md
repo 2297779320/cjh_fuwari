@@ -165,6 +165,7 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 ## 边缘 AI
 
 - [SOPHGO CV84x6 上的 LLM 应用](/posts/linux/p8-meeting-minutes/)——P8 会议纪要复盘
+- [端侧模型基础九讲](/posts/ai/edge-model-basics/)——KV cache 预算、AWQ / bmodel 静态图，以及 prompt 与 LoRA 的边界
 
 ## 其他笔记
 
