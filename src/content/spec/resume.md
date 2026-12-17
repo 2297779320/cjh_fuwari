@@ -12,7 +12,7 @@
 | 多媒体与驱动 | ALSA、DRM、V4L2、KVM 等标准驱动库；RK 的 RGA、MPP；YUV / RGB 视频帧格式 |
 | 系统与并发 | Linux 系统与 event 应用、字符设备驱动；多进程多线程编程；了解分布式 |
 | 工具与协议 | GDB、valgrind、makefile、cmake、Git、SVN；TCP / UDP socket、jsonRPC、HTTP、epoll |
-| 端侧 AI | C++17、CMake 交叉编译（aarch64）；算能 Sophon（bmrt、bmvpu、tpu-mlir）、bmodel 量化与部署（F32 / F16 / bf16 / AWQ / GPTQ）；端侧 LLM（Qwen3 系列、GLM-4）、提示词工程、长文本 map-reduce、向量检索；HTTP / WSS 网关、systemd 多域部署 |
+| 端侧 AI | C++17、CMake 交叉编译（aarch64）；算能 Sophon（bmrt、bmvpu、tpu-mlir）、bmodel 量化与部署（F32 / F16 / bf16 / AWQ / GPTQ）；端侧 LLM（Qwen3 系列、GLM-4）、提示词工程、长文本 map-reduce、混合检索（稠密 + BM25 / RRF）、VLM 转换、LoRA 训练与合并；HTTP / WSS 网关、systemd 多域部署 |
 | 语言 | C、C++17、shell |
 
 ## 工作经历
@@ -29,6 +29,8 @@
 ### MorphEdge 智能会议纪要一体机 · 端侧 LLM 应用层 · 2025.09 – 至今
 
 - 设计并落地「铺地图 → 归并 → 分题成稿 → 汇总」四步 COT 管线，按分片预算做 map-reduce，解决小参数模型在整场会议长文本下的上下文溢出与结论层塌陷；纪要全程板端生成，不依赖云端
+- 四步纪要增加主题段校验与有界修复闭环，终稿输出合法 Markdown；前端支持分页浏览、就地编辑与跟随滚动，模板侧补背景摘要形态
+- 系统按三层进程模型组织：控制面内核独持生命周期真源，本地 API 网关做 HTTP ⇄ 控制面协议，服务进程按角色域拆分（解码 / 编码 / 推理 / ASR / LLM / 存证 / 导出）；四层 Manifest（APP → Module → Service → Instance/Channel）声明部署，声明路数与 `channel_capacity` 能力上限分离，作为热加载守卫；数据面共享内存，控制面 UDS / 回环 TCP
 - 任务化 LLM 引擎 + 预算表按「模型名 × 可用内存」查表，Qwen3-4B / Qwen3-8B / GLM-4-9B 各自档位独立配置，新增模型或调参只改 JSON、不动 C++；对外提供 OpenAI 兼容端点
 - 提示词工程落到可执行约束：需要模型「判断」的规则改写为可数阈值（字数下限、条目上限、拿不准时的默认落点），组装层加四道只丢弃、不改写的兜底；一场会的待办从 89 条收敛到 25–30 条
 - 完成纪要交付闭环：结果落盘与会话历史、Markdown 渲染配白名单消毒与 CSP 收口、二维码受控分享，全程受「数据不出域」约束
@@ -39,10 +41,12 @@
 - 独立完成 11 个模型在 CV84X6 上的 bmodel 转换与量化验收：ASR（SenseVoice、Paraformer、FireRedASR2-AED、Qwen3-ASR）、声纹（CAM++、ECAPA-TDNN、ERes2Net-huge）、流式 VAD、LLM（Qwen3-4B、Qwen3-8B、GLM-4-9B）、Embedding（Qwen3-Embedding-0.6B）
 - LLM 档位落地：4B-AWQ seq8192、8B seq4096 生产档、GLM-4-9B 自量化 w4bf16 seq4096（补 ChatGLM RoPE base 补丁、接入 AWQ / GPTQ 预量化权重）；Embedding 单独出图，做 last-token pooling + L2 归一化、裁掉 lm_head
 - 把「能跑」做成「可复现」：芯片识别与 kernel_module 校验（同名不同模块、bmodel 不互通）、whl 与源码树两种 tpu-mlir 形态的环境自适应、环境体检脚本与自检门禁；转换验收统一走 ONNX / cmodel 数值对拍
+- 扩展到视觉与检测模型：Qwen2.5-VL-3B-AWQ、MiniCPM-V 4.0（BF16 + llm_convert）、YOLO11s（COCO80 / 图内 NMS / F16 4core，raw heads + cmodel 校验）、RTMDet-tiny 检测工程；新增 LoRA 探索工程，打通云端训练 → merge → CV84X6 编译，并给出边端两种部署形态说明
 
 ### MorphEdge-KB 端侧知识包 · 2025.09 – 至今
 
-- 定义知识包 v2 契约（模型身份、池化方式、检索建议），实现离线向量化构建与校验工具、设备端加载 / 校验 / 检索 / 渲染；docid 全库唯一、断点续跑幂等，错误码与参数校验可验证
+- 定义知识包 v2 → v3 契约（模型身份、池化方式、检索建议）；v3 启用混合检索：稠密向量 + BM25 词法倒排 + RRF 融合，构建侧产出 chunks / int8 向量 / 词法索引 / manifest，校验器核对字段、二进制布局、各文件 sha256 与倒排自洽性
+- 接入 docx / pdf / pptx 转 Markdown 工具并记录单库 2 万块上限；jieba 词典 vendored、sha256 写进 manifest，保证构建端与设备端同词典；docid 全库唯一、断点续跑幂等
 
 ### RK3588 / 3399 / 3576 平台分布式接口机及迭代 · 核心开发者 · 2022.05 – 2025.08
 
