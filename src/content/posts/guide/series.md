@@ -91,6 +91,7 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 - [音频开发（备忘录）](/posts/linux/alsa/)——ALSA-lib 用户态基础
 - [ALSA 设备模型精读](/posts/linux/alsa-device-model/)——Card/Device/Subdevice 枚举、hw 设备名与按 Card ID 稳定定位
 - [ALSA PCM 数据格式与内存布局精读](/posts/linux/alsa-pcm-format/)——Sample/Frame、S24_LE 与 S24_3LE、交错布局与 Channel Map
+- [ALSA PCM 阻塞读写精读](/posts/linux/alsa-pcm-blocking/)——avail / twake、等待队列与非阻塞续传
 
 ## 嵌入式开发
 
