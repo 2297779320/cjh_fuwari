@@ -9,7 +9,7 @@
 | 方向 | 内容 |
 | --- | --- |
 | 图形与前端 | AWTK、Qt 等前端框架；银河麒麟下客户端开发经历 |
-| 多媒体与驱动 | ALSA、DRM、V4L2、KVM 等标准驱动库；RK 的 RGA、MPP；YUV / RGB 视频帧格式 |
+| 多媒体与驱动 | ALSA、DRM、V4L2、KVM 等标准驱动库；RK 的 RGA、MPP；YUV / RGB 视频帧格式；音视频解复用与 TS 复用、RTSP / RTMP 推拉流 |
 | 系统与并发 | Linux 系统与 event 应用、字符设备驱动；多进程多线程编程；了解分布式 |
 | 工具与协议 | GDB、valgrind、makefile、cmake、Git、SVN；TCP / UDP socket、jsonRPC、HTTP、epoll |
 | 端侧 AI | C++17、CMake 交叉编译（aarch64）；算能 Sophon（bmrt、bmvpu、tpu-mlir）、bmodel 量化与部署（F32 / F16 / bf16 / AWQ / GPTQ）；端侧 LLM（Qwen3 系列、GLM-4）、提示词工程、长文本 map-reduce、混合检索（稠密 + BM25 / RRF）、VLM 转换、LoRA 训练与合并、数据标注（MakeSense 等）、YOLO 训练与 ONNX 导出；HTTP / WSS 网关、systemd 多域部署 |
@@ -56,6 +56,13 @@
 - 精度验收口径：在 test split 上计算 mAP，阈值 mAP50 ≥ 0.85、mAP50-95 ≥ 0.55、计数误差 ≤ 5%
 - 导出 ONNX 时固定算能部署约束：opset 17、`nms=False`、`nc=1`、输出 `[1,5,8400]`、RGB 输入除以 255；图内 NMS 编不过，NMS 与跟踪留到板端实现
 - ByteTrack 跟踪 `track_buffer=30` 容忍交错遮挡，配合 ROI 过滤与出区销 ID 防止重复计数；Gradio 页面完成逐帧检测、跟踪 ID 与实时数量叠加验证
+
+### 音视频解复用与推拉流链路
+
+- RTSP 拉流侧（`rtsptool`）：通过 `LiveStreamAddVideoTrack` / `LiveStreamAddAudioTrack` 注册 H.264 / AAC 轨道，以 `pfGetFrame` 回调逐帧取流，把解复用后的音视频 ES 分别落盘；按 `CRTSP_STATE_PLAY_FINISH` / `CRTSP_STATE_DISCONNECT` 感知播放结束与断连
+- RTSP 服务端（`StreamServer`）：默认 554 端口，处理 RTP 包解析、UDP 单播 / 组播、传输方式切换与转发列表管理；`RTSP_SERVER_LISTEN_CNT` 支持多客户端接入
+- TS 复用与发送（`minicodec`）：ES → TS 封装，维护 PID / PCR / PTS；修复 PCR 时间戳步进不一致，改为固定步进并在启动 / 跳变后重新对齐时基；TS 发送线程绑核 CPU1、追赶限速并输出上下文切换诊断
+- 推流协议层（`minicodec/app/livestream`）：统一封装 RTMP / RTSP / HLS / SRT / UDP（单播 / 组播）/ ERT-P2P 等通道，维护 8 路发送与接收通道的连接状态机（打开 / 连接中 / 已连接 / 推流中 / 接收中 / 重连）
 
 ### RK3588 / 3399 / 3576 平台分布式接口机及迭代 · 核心开发者 · 2022.05 – 2025.08
 
