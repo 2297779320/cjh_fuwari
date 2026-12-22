@@ -103,6 +103,7 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 - [嵌入式私有 SDK 设计模式精读](/posts/rt/sdk-design-patterns/)——两个边界、ops 表、注册表与观察者
 - [嵌入式 Linux 启动流程精读](/posts/linux/boot-flow/)——BootROM 到 init 的逐级排查
 - [从零编译 RK3588](/posts/rk3588/build-from-scratch/)——BSP 5.10、设备树、RKFW 打包与 RKDevTool 刷机
+- [从 Linux 思维切到 RTOS](/posts/rtos/rt-thread-from-linux/)——RT-Thread 的三个硬约束、任务划分表与调试清单
 - [软件开发架构](/posts/linux/set/)——从集合与结构看软件组织
 - [myCommon 嵌入式 C 框架：一次完整的代码审查与修复实践](/posts/myCommon/code-review-and-fix/)
 - [libusb 驱动与应用](/posts/driver/libusb/)
