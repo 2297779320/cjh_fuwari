@@ -12,7 +12,7 @@
 | 多媒体与驱动 | ALSA、DRM、V4L2、KVM 等标准驱动库；RK 的 RGA、MPP；YUV / RGB 视频帧格式 |
 | 系统与并发 | Linux 系统与 event 应用、字符设备驱动；多进程多线程编程；了解分布式 |
 | 工具与协议 | GDB、valgrind、makefile、cmake、Git、SVN；TCP / UDP socket、jsonRPC、HTTP、epoll |
-| 端侧 AI | C++17、CMake 交叉编译（aarch64）；算能 Sophon（bmrt、bmvpu、tpu-mlir）、bmodel 量化与部署（F32 / F16 / bf16 / AWQ / GPTQ）；端侧 LLM（Qwen3 系列、GLM-4）、提示词工程、长文本 map-reduce、混合检索（稠密 + BM25 / RRF）、VLM 转换、LoRA 训练与合并；HTTP / WSS 网关、systemd 多域部署 |
+| 端侧 AI | C++17、CMake 交叉编译（aarch64）；算能 Sophon（bmrt、bmvpu、tpu-mlir）、bmodel 量化与部署（F32 / F16 / bf16 / AWQ / GPTQ）；端侧 LLM（Qwen3 系列、GLM-4）、提示词工程、长文本 map-reduce、混合检索（稠密 + BM25 / RRF）、VLM 转换、LoRA 训练与合并、数据标注（MakeSense 等）、YOLO 训练与 ONNX 导出；HTTP / WSS 网关、systemd 多域部署 |
 | 语言 | C、C++17、shell |
 
 ## 工作经历
@@ -47,6 +47,15 @@
 
 - 定义知识包 v2 → v3 契约（模型身份、池化方式、检索建议）；v3 启用混合检索：稠密向量 + BM25 词法倒排 + RRF 融合，构建侧产出 chunks / int8 向量 / 词法索引 / manifest，校验器核对字段、二进制布局、各文件 sha256 与倒排自洽性
 - 接入 docx / pdf / pptx 转 Markdown 工具并记录单库 2 万块上限；jieba 词典 vendored、sha256 写进 manifest，保证构建端与设备端同词典；docid 全库唯一、断点续跑幂等
+
+### 视觉检测模型训练（YOLO11s）· 数据标注与训练验证
+
+- 使用 MakeSense 等工具完成数据集标注与质检；将 COCO JSON 标注转换为 YOLO 归一化中心格式，按图片 ID 分组、无标注图写空文件，生成 `data.yaml`，单类 `pig` 与部署侧 `nc=1` 对齐
+- 在 AutoDL 云端微调 Ultralytics YOLO11s：PigDetect 2431 张、640×640、150 epochs、batch 16、lr 0.01（SGD）、早停 patience 30、close_mosaic 10；配置驱动训练，新增业务只需一份 `configs/<任务>.yaml`
+- 另完成 VOC2012 20 类（train 8078 / val 2308 / test 1154）的 XML → YOLO 转换与完整训练配置
+- 精度验收口径：在 test split 上计算 mAP，阈值 mAP50 ≥ 0.85、mAP50-95 ≥ 0.55、计数误差 ≤ 5%
+- 导出 ONNX 时固定算能部署约束：opset 17、`nms=False`、`nc=1`、输出 `[1,5,8400]`、RGB 输入除以 255；图内 NMS 编不过，NMS 与跟踪留到板端实现
+- ByteTrack 跟踪 `track_buffer=30` 容忍交错遮挡，配合 ROI 过滤与出区销 ID 防止重复计数；Gradio 页面完成逐帧检测、跟踪 ID 与实时数量叠加验证
 
 ### RK3588 / 3399 / 3576 平台分布式接口机及迭代 · 核心开发者 · 2022.05 – 2025.08
 
