@@ -106,6 +106,7 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 - [从 Linux 思维切到 RTOS](/posts/rtos/rt-thread-from-linux/)——RT-Thread 的三个硬约束、任务划分表与调试清单
 - [从内核机制到产品落地](/posts/rtos/rt-thread-productization/)——设备框架、HardFault 调试链、DFS/lwIP 与多核取舍
 - [从 C 工程师视角学算能 BM Runtime](/posts/embedded/bm-runtime-from-c/)——句柄与生命周期、SHARE_MEM 坑、launch 同步与设备内存所有权
+- [从能跑到跑快：BM Runtime 进阶](/posts/embedded/bmrt-video-pipeline/)——VPU 排水、share_mem vs io_alone、KV 步进与视频零拷贝
 - [软件开发架构](/posts/linux/set/)——从集合与结构看软件组织
 - [myCommon 嵌入式 C 框架：一次完整的代码审查与修复实践](/posts/myCommon/code-review-and-fix/)
 - [libusb 驱动与应用](/posts/driver/libusb/)
