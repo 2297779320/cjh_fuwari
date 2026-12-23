@@ -108,6 +108,7 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 - [从 C 工程师视角学算能 BM Runtime](/posts/embedded/bm-runtime-from-c/)——句柄与生命周期、SHARE_MEM 坑、launch 同步与设备内存所有权
 - [从能跑到跑快：BM Runtime 进阶](/posts/embedded/bmrt-video-pipeline/)——VPU 排水、share_mem vs io_alone、KV 步进与视频零拷贝
 - [BSP：让操作系统跑在板子上](/posts/embedded/bsp-from-board-up/)——rt_hw_board_init、OEM 串口两处配置、刷机包定制与选型三步法
+- [BSP 进阶：让 RTOS 真正跑起来的三个心脏](/posts/embedded/bsp-three-hearts/)——libcpu 伪造栈帧、启动汇编与向量表、SCons 与 rt_device 驱动框架
 - [软件开发架构](/posts/linux/set/)——从集合与结构看软件组织
 - [myCommon 嵌入式 C 框架：一次完整的代码审查与修复实践](/posts/myCommon/code-review-and-fix/)
 - [libusb 驱动与应用](/posts/driver/libusb/)
