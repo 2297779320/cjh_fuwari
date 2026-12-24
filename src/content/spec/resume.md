@@ -9,7 +9,7 @@
 ## 个人优势
 
 - **7 年嵌入式 Linux 音视频开发**：RK（3588 / 3399 / 3576）、海思双平台，从 IPC/NVR 联调做到分布式音视频平台底层设计；主导项目落地 **深圳急救中心、莆田数据中心、上海国港指挥中心**，年出货 **上万台**。
-- **端侧 AI 全链路落地**：主导自研 MorphEdge 端侧 LLM 会议纪要产品（团队 3 人），11 个模型在算能 CV84X6 完成 bmodel 转换与量化验收，4B/8B/9B LLM 本地部署，全程数据不出域。
+- **端侧 AI 全链路落地**：主导自研 MorphEdge 端侧 LLM 会议纪要产品（团队 3 人），12 个模型在算能 CV84X6 完成 bmodel 转换与量化验收，4B/8B/9B LLM 本地部署，全程数据不出域。
 - **性能与稳定性**：分布式帧同步 ≤ 5 帧、单屏 ≤ 3 帧；单机最多 **64 路 720P@30** 视频拉流，输出稳定。
 - **工程化与提效**：三层进程模型、四层 Manifest、任务化 LLM 引擎 + 预算表；借助 CrommaCode 跨 Agent 平台与固定服务器 Docker 快速落地，把「能跑」做成「可复现」。
 
@@ -30,13 +30,14 @@
 
 ### 北京流金岁月科技有限公司 · 中级软件工程师 · 2025.09 – 至今
 
+- 广电级音视频编解码器开发及维护。
 - **主导自研 MorphEdge 端侧 LLM 会议纪要一体机**（团队 3 人），负责应用层与端侧模型落地。
 - 设计「铺底图 → 归并 → 分题成稿 → 汇总」四步 CoT 管线，按分片预算做 map-reduce，解决小参数模型长文本上下文溢出；一场会待办从 **89 条收敛到 25–30 条**（实测）。
-- 独立完成 **11 个模型**在 CV84X6 上的 bmodel 转换与量化验收，覆盖 ASR / 声纹 / VAD / LLM / Embedding 五类。
+- 独立完成 **12 个模型**在 CV84X6 上的 bmodel 转换与量化验收，覆盖 ASR / 声纹 / VAD / LLM / Embedding 五类。
 - 定义端侧知识包 v3 契约，启用稠密向量 + BM25 + RRF 混合检索；构建端与设备端词典 / 校验一致。
 - 借助 CrommaCode 跨 Agent 平台与固定服务器 Docker，快速复现并落地模型转换与部署流程。
 
-### 深圳市东微智能科技股份有限公司 · 嵌入式后端工程师 · 2020 – 2025.08
+### 深圳市东微智能科技股份有限公司 · 嵌入式后端工程师 · 2020.11 – 2025.08
 
 - **核心开发者（团队 4 人）**，主导软 KVM、分布式横幅服务、第一代 OSD 坐席前端等项目，均已上线。
 - 项目落地 **深圳急救中心、莆田数据中心、上海国港指挥中心**，年出货 **上万台**。
@@ -65,7 +66,7 @@
 
 ### MorphModels 端侧模型转换与量化 · 2025.09 – 至今
 
-- 独立完成 11 个模型在 CV84X6 上的 bmodel 转换与量化验收：ASR（SenseVoice、Paraformer、FireRedASR2-AED、Qwen3-ASR）、声纹（CAM++、ECAPA-TDNN、ERes2Net-huge）、流式 VAD、LLM（Qwen3-4B、Qwen3-8B、GLM-4-9B）、Embedding（Qwen3-Embedding-0.6B）。
+- 独立完成 12 个模型在 CV84X6 上的 bmodel 转换与量化验收：ASR（SenseVoice、Paraformer、FireRedASR2-AED、Qwen3-ASR）、声纹（CAM++、ECAPA-TDNN、ERes2Net-huge）、流式 VAD、LLM（Qwen3-4B、Qwen3-8B、GLM-4-9B）、Embedding（Qwen3-Embedding-0.6B）。
 - LLM 档位落地：4B-AWQ seq8192、8B seq4096 生产档、GLM-4-9B 自量化 w4bf16 seq4096（补 ChatGLM RoPE base 补丁、接入 AWQ / GPTQ 预量化权重）；Embedding 单独出图，做 last-token pooling + L2 归一化、裁掉 lm_head。
 - 把「能跑」做成「可复现」：芯片识别与 kernel_module 校验（同名不同模块、bmodel 不互通）、whl 与源码树两种 tpu-mlir 形态的环境自适应、环境体检脚本与自检门禁；转换验收统一走 ONNX / cmodel 数值对拍。
 - 扩展到视觉与检测模型：Qwen2.5-VL-3B-AWQ、MiniCPM-V 4.0（BF16 + llm_convert）、YOLO11s（COCO80 / 图内 NMS / F16 4core，raw heads + cmodel 校验）、RTMDet-tiny 检测工程；新增 LoRA 探索工程，打通云端训练 → merge → CV84X6 编译，并给出边端两种部署形态说明。
@@ -75,7 +76,7 @@
 - 定义知识包 v2 → v3 契约（模型身份、池化方式、检索建议）；v3 启用混合检索：稠密向量 + BM25 词法倒排 + RRF 融合，构建侧产出 chunks / int8 向量 / 词法索引 / manifest，校验器核对字段、二进制布局、各文件 sha256 与倒排自洽性。
 - 接入 docx / pdf / pptx 转 Markdown 工具并记录单库 2 万块上限；jieba 词典 vendored、sha256 写进 manifest，保证构建端与设备端同词典；docid 全库唯一、断点续跑幂等。
 
-### YOLO11s 视觉检测模型训练 · 公司项目 · 数据标注与训练验证
+### YOLO11s 视觉检测模型训练 · 公司项目 · 数据标注与训练验证 · 2025.09 – 至今
 
 - 基于欧洲开源数据集与 OpenDataLab 数据，使用 MakeSense 等工具完成标注与质检，将 COCO JSON 转为 YOLO 归一化中心格式，单类 `pig` 与部署侧 `nc=1` 对齐。
 - 在 AutoDL 云端微调 Ultralytics YOLO11s：PigDetect 2431 张、640×640、150 epochs、batch 16、lr 0.01（SGD）、早停 patience 30、close_mosaic 10；配置驱动训练，新增业务只需一份 `configs/<任务>.yaml`。
