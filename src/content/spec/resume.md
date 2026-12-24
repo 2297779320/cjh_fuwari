@@ -21,7 +21,7 @@
 | 端侧 AI | 算能 Sophon（bmrt / bmvpu / tpu-mlir）、bmodel 量化（F32 / F16 / bf16 / AWQ / GPTQ）；Qwen3 / GLM-4 / Qwen2.5-VL 部署；Prompt 工程、map-reduce、混合检索（稠密 + BM25 + RRF）、LoRA 训练与合并、YOLO 训练与 ONNX 导出 |
 | 系统与并发 | Linux 应用与字符设备驱动、多进程多线程、epoll、UDS / 回环 TCP、共享内存 |
 | 工具与协议 | GDB、valgrind、Makefile / CMake、Git / SVN；TCP / UDP、JSON-RPC、HTTP / WSS、systemd |
-| 语言 | C、C++17、Shell |
+| 语言 | C、C++17、Python、Shell |
 | 图形与前端 | AWTK、Qt；银河麒麟客户端开发 |
 | AI 提效 | CrommaCode（跨 Agent 平台，支持移动设备控制）、Claude Code；固定服务器 Docker 环境快速复现与部署 |
 | 加分项 | 熟悉 RT-Thread 内核机制与 BSP 流程（`rt_hw_board_init`、libcpu、设备树、CV84X6 Linux BSP 启动链）；已输出系列技术博客并有真机实操 |
