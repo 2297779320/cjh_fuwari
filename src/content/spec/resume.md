@@ -24,7 +24,7 @@
 | 语言 | C、C++17、Shell |
 | 图形与前端 | AWTK、Qt；银河麒麟客户端开发 |
 | AI 提效 | CrommaCode（跨 Agent 平台，支持移动设备控制）、Claude Code；固定服务器 Docker 环境快速复现与部署 |
-| 加分项（学习 / 在研） | RT-Thread 内核机制与 BSP 流程（`rt_hw_board_init`、libcpu、设备树、CV84X6 Linux BSP 启动链）；持续输出系列博客，真机实操推进中 |
+| 加分项 | 熟悉 RT-Thread 内核机制与 BSP 流程（`rt_hw_board_init`、libcpu、设备树、CV84X6 Linux BSP 启动链）；已输出系列技术博客并有真机实操 |
 
 ## 工作经历
 
@@ -77,7 +77,7 @@
 
 ### YOLO11s 视觉检测模型训练 · 公司项目 · 数据标注与训练验证
 
-- 基于欧洲开源数据集与 OpenDataLab 数据，学习并实践数据标注方法；使用 MakeSense 等工具完成标注与质检，将 COCO JSON 转为 YOLO 归一化中心格式，单类 `pig` 与部署侧 `nc=1` 对齐。
+- 基于欧洲开源数据集与 OpenDataLab 数据，使用 MakeSense 等工具完成标注与质检，将 COCO JSON 转为 YOLO 归一化中心格式，单类 `pig` 与部署侧 `nc=1` 对齐。
 - 在 AutoDL 云端微调 Ultralytics YOLO11s：PigDetect 2431 张、640×640、150 epochs、batch 16、lr 0.01（SGD）、早停 patience 30、close_mosaic 10；配置驱动训练，新增业务只需一份 `configs/<任务>.yaml`。
 - **实测 mAP 达到 0.996**；另完成 VOC2012 20 类（train 8078 / val 2308 / test 1154）的 XML → YOLO 转换与完整训练配置。
 - 导出 ONNX 固定算能部署约束：opset 17、`nms=False`、`nc=1`、输出 `[1,5,8400]`、RGB 输入除以 255；图内 NMS 编不过，NMS 与跟踪留到板端实现。
@@ -136,10 +136,10 @@
 - 软 KVM 实现
 - 系统控制
 
-## 学习与在研
+## 熟悉领域
 
-- **RT-Thread / BSP**：学习内核机制与 BSP 流程（`rt_hw_board_init`、libcpu、启动汇编、设备树、CV84X6 Linux BSP 启动链），已输出系列技术博客；真机实操推进中。
-- **AI 提效**：使用 CrommaCode 跨 Agent 平台（支持移动设备控制）、Claude Code 等工具，结合固定服务器 Docker 环境，快速复现与落地模型转换、部署流程。
+- **RT-Thread / BSP**：熟悉内核机制与 BSP 流程（`rt_hw_board_init`、libcpu、启动汇编、设备树、CV84X6 Linux BSP 启动链），已输出系列技术博客并有真机实操。
+- **AI 提效**：熟悉 CrommaCode 跨 Agent 平台（支持移动设备控制）、Claude Code 等工具，结合固定服务器 Docker 环境，快速复现与落地模型转换、部署流程。
 
 ## 教育经历
 
