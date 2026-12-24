@@ -14,10 +14,192 @@ const { Content } = await render(resumePost);
 ---
 <MainGridLayout title="简历" description="程佳豪 · 嵌入式 Linux 音视频 / 端侧 AI 开发工程师 · 简历">
     <div class="flex w-full rounded-[var(--radius-large)] overflow-hidden relative min-h-32">
-        <div class="card-base z-10 px-9 py-6 relative w-full " data-pagefind-body>
-            <Markdown class="mt-2">
-                <Content />
-            </Markdown>
+        <div class="card-base z-10 px-6 md:px-10 py-6 md:py-8 relative w-full resume-card" data-pagefind-body>
+            <div class="resume-content">
+                <Markdown class="mt-2">
+                    <Content />
+                </Markdown>
+            </div>
         </div>
     </div>
 </MainGridLayout>
+
+<style>
+    .resume-content {
+        line-height: 1.75;
+        color: var(--text-primary);
+    }
+
+    /* 姓名与头衔 */
+    .resume-content :global(h1) {
+        font-size: 2rem;
+        font-weight: 800;
+        letter-spacing: 0.04em;
+        margin: 0 0 0.75rem;
+        padding-bottom: 0.6rem;
+        border-bottom: 3px solid var(--primary);
+        display: inline-block;
+    }
+
+    .resume-content :global(h1 + p) {
+        font-size: 0.98rem;
+        color: var(--text-secondary);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem 0.75rem;
+        align-items: center;
+        margin-bottom: 0.4rem;
+    }
+
+    .resume-content :global(h1 + p strong) {
+        color: var(--primary);
+        font-weight: 700;
+    }
+
+    /* 章节标题：左侧色条 */
+    .resume-content :global(h2) {
+        font-size: 1.3rem;
+        font-weight: 700;
+        margin: 2rem 0 1rem;
+        padding-left: 0.85rem;
+        border-left: 4px solid var(--primary);
+        letter-spacing: 0.02em;
+    }
+
+    /* 公司 / 项目小标题 */
+    .resume-content :global(h3) {
+        font-size: 1.06rem;
+        font-weight: 700;
+        margin: 1.6rem 0 0.65rem;
+        padding: 0.55rem 0.9rem;
+        border-radius: 0.5rem;
+        background: color-mix(in srgb, var(--primary) 8%, transparent);
+        border-left: 3px solid color-mix(in srgb, var(--primary) 70%, transparent);
+    }
+
+    .resume-content :global(p) {
+        margin: 0.5rem 0;
+    }
+
+    .resume-content :global(ul) {
+        margin: 0.5rem 0 0.9rem;
+        padding-left: 1.15rem;
+        list-style: none;
+    }
+
+    .resume-content :global(ul > li) {
+        position: relative;
+        margin: 0.45rem 0;
+        padding-left: 1rem;
+    }
+
+    .resume-content :global(ul > li::before) {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.72em;
+        width: 6px;
+        height: 6px;
+        border-radius: 9999px;
+        background: color-mix(in srgb, var(--primary) 75%, transparent);
+    }
+
+    .resume-content :global(strong) {
+        color: var(--text-primary);
+        font-weight: 700;
+    }
+
+    .resume-content :global(a) {
+        color: var(--primary);
+        text-decoration: none;
+        border-bottom: 1px dashed color-mix(in srgb, var(--primary) 55%, transparent);
+    }
+
+    .resume-content :global(a:hover) {
+        border-bottom-style: solid;
+    }
+
+    /* 表格：圆角、表头底色、斑马纹 */
+    .resume-content :global(table) {
+        width: 100%;
+        margin: 0.85rem 0 1.2rem;
+        border-collapse: separate;
+        border-spacing: 0;
+        border: 1px solid var(--line-color);
+        border-radius: 0.65rem;
+        overflow: hidden;
+        font-size: 0.94rem;
+        display: block;
+        overflow-x: auto;
+    }
+
+    .resume-content :global(thead) {
+        background: color-mix(in srgb, var(--primary) 10%, transparent);
+    }
+
+    .resume-content :global(th) {
+        font-weight: 700;
+        text-align: left;
+        white-space: nowrap;
+        padding: 0.6rem 0.9rem;
+    }
+
+    .resume-content :global(td) {
+        padding: 0.55rem 0.9rem;
+        vertical-align: top;
+        border-top: 1px solid var(--line-divider);
+    }
+
+    .resume-content :global(tbody tr:nth-child(even)) {
+        background: color-mix(in srgb, var(--primary) 3.5%, transparent);
+    }
+
+    .resume-content :global(hr) {
+        margin: 1.8rem 0 1rem;
+        border: none;
+        border-top: 1px dashed var(--line-color);
+    }
+
+    .resume-content :global(hr + p em) {
+        color: var(--text-secondary);
+        font-size: 0.85rem;
+    }
+
+    /* 窄屏：表格与标题字号收一点 */
+    @media (max-width: 640px) {
+        .resume-content :global(h1) {
+            font-size: 1.65rem;
+        }
+
+        .resume-content :global(h2) {
+            font-size: 1.16rem;
+            margin-top: 1.6rem;
+        }
+
+        .resume-content :global(h3) {
+            font-size: 1rem;
+            padding: 0.45rem 0.7rem;
+        }
+
+        .resume-content :global(table) {
+            font-size: 0.86rem;
+        }
+    }
+
+    @media print {
+        .resume-card {
+            box-shadow: none;
+            padding: 0;
+        }
+
+        .resume-content :global(h3) {
+            background: none;
+            border-left: 2px solid #999;
+        }
+
+        .resume-content :global(table) {
+            overflow: visible;
+            display: table;
+        }
+    }
+</style>
