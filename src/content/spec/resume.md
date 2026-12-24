@@ -78,11 +78,11 @@
 
 ### YOLO11s 视觉检测模型训练 · 公司项目 · 数据标注与训练验证 · 2025.09 – 至今
 
-- 基于欧洲开源数据集与 OpenDataLab 数据，使用 MakeSense 等工具完成标注与质检，将 COCO JSON 转为 YOLO 归一化中心格式，单类 `pig` 与部署侧 `nc=1` 对齐。
-- 在 AutoDL 云端微调 Ultralytics YOLO11s：PigDetect 2431 张、640×640、150 epochs、batch 16、lr 0.01（SGD）、早停 patience 30、close_mosaic 10；配置驱动训练，新增业务只需一份 `configs/<任务>.yaml`。
-- **实测 mAP 达到 0.996**；另完成 VOC2012 20 类（train 8078 / val 2308 / test 1154）的 XML → YOLO 转换与完整训练配置。
-- 导出 ONNX 固定算能部署约束：opset 17、`nms=False`、`nc=1`、输出 `[1,5,8400]`、RGB 输入除以 255；图内 NMS 编不过，NMS 与跟踪留到板端实现。
-- ByteTrack 跟踪 `track_buffer=30` 容忍交错遮挡，配合 ROI 过滤与出区销 ID 防止重复计数；Gradio 页面完成逐帧检测、跟踪 ID 与实时数量叠加验证。
+- 猪只检测用 PigBench / PigDetect 官方划分（train 2431 / val 250 / test 250，单类 `pig`、`nc=1`），另完成 PASCAL VOC2012 20 类（train+val 按 seed=42 重切 8078 / 2308 / 1154）；自写 COCO / VOC XML → YOLO 转换脚本，并做文件名与标签一一对应、类别越界、抽样画框质检。
+- 在 compshare 云端（RTX 4090 24GB）微调 Ultralytics YOLO11s：640×640、150 epochs、batch 16、SGD lr 0.01、早停 patience 30、close_mosaic 10；配置驱动训练（`configs/<任务>.yaml` + `scripts/train.py`），单次训练约 28 分钟。
+- 实测（val split）：猪只模型 250 张 / 3544 实例，P=0.975、R=0.966、mAP50=0.986、mAP50-95=0.854；VOC2012 首轮 mAP50=0.767、mAP50-95=0.582。
+- 导出 ONNX 固定算能部署约束：opset 17、`nms=False`、`nc=1`、输出 `[1,5,8400]`、RGB 输入除以 255；图内 NMS 编不过，NMS 与跟踪留到板端实现；板端 bmodel 精度尚未验收。
+- 提供 ByteTrack 配置（`track_buffer=30`）与 Gradio 逐帧验证页面；计数误差与 test split 验收未完成。
 
 ### 音视频解复用与推拉流链路
 
