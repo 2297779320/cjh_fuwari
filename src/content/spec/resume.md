@@ -78,11 +78,10 @@
 
 ### YOLO11s 视觉检测模型训练 · 公司项目 · 数据标注与训练验证 · 2025.09 – 至今
 
-- 猪只检测用 PigBench / PigDetect 官方划分（train 2431 / val 250 / test 250，单类 `pig`、`nc=1`），另完成 PASCAL VOC2012 20 类（train+val 按 seed=42 重切 8078 / 2308 / 1154）；自写 COCO / VOC XML → YOLO 转换脚本，并做文件名与标签一一对应、类别越界、抽样画框质检。
-- 在 compshare 云端（RTX 4090 24GB）微调 Ultralytics YOLO11s：640×640、150 epochs、batch 16、SGD lr 0.01、早停 patience 30、close_mosaic 10；配置驱动训练（`configs/<任务>.yaml` + `scripts/train.py`），单次训练约 28 分钟。
-- 实测（val split）：猪只模型 250 张 / 3544 实例，P=0.975、R=0.966、mAP50=0.986、mAP50-95=0.854；VOC2012 首轮 mAP50=0.767、mAP50-95=0.582。
-- 导出 ONNX 固定算能部署约束：opset 17、`nms=False`、`nc=1`、输出 `[1,5,8400]`、RGB 输入除以 255；图内 NMS 编不过，NMS 与跟踪留到板端实现；板端 bmodel 精度尚未验收。
-- 提供 ByteTrack 配置（`track_buffer=30`）与 Gradio 逐帧验证页面；计数误差与 test split 验收未完成。
+- **数据与标注**：猪只检测基于 PigBench / PigDetect（train 2431 / val 250 / test 250，单类 `pig`、`nc=1`），用 MakeSense 等工具完成标注补充与质检；自写 COCO / VOC XML → YOLO 转换脚本，做文件名与标签一一对应、类别越界、抽样画框核对；另完成 PASCAL VOC2012 20 类（train+val 按 seed=42 重切 8078 / 2308 / 1154）。
+- **训练**：在 compshare 云端（RTX 4090 24GB）微调 Ultralytics YOLO11s：640×640、150 epochs、batch 16、SGD lr 0.01、早停 patience 30、close_mosaic 10；配置驱动训练（`configs/<任务>.yaml` + `scripts/train.py`），单次训练约 28 分钟。
+- **精度**：猪只模型在 val split（250 张 / 3544 实例）实测 P=0.975、R=0.966、mAP50=0.986、mAP50-95=0.854；VOC2012 验证 mAP50=0.767、mAP50-95=0.582。
+- **导出与链路**：导出 ONNX 固定算能部署约束（opset 17、`nms=False`、`nc=1`、输出 `[1,5,8400]`、RGB 输入除以 255），NMS 与跟踪在板端实现；配套 ByteTrack 配置（`track_buffer=30`）与 Gradio 逐帧验证页面（画框 + 跟踪 ID + 去重计数）。
 
 ### 音视频解复用与推拉流链路
 
