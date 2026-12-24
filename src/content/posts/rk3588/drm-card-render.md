@@ -13,6 +13,8 @@ lang: 'zh-CN'
 
 答案不在「哪个更强」，而在「哪个有权限」。这篇的落点是：**card 与 render 不是两台设备，是两套授权。**
 
+想看更内核的一层——同一块 card0 为什么两个模块看到不同对象、handle 为何不能跨文件、`dup` 后事件去了哪——见[《DRM 文件上下文与显示控制权》](/posts/rk3588/drm-file-context-master/)。
+
 ## 一、两个节点，两套权限
 
 | 节点 | 类型 | 职责 |
@@ -106,7 +108,7 @@ RK3588 上，**Mali 负责生成图像，VOP2 负责显示图像**。选节点�
 
 ## DRM 系列导航
 
-[显示软件栈](/posts/rk3588/display-stack/) · [对象边界](/posts/rk3588/drm-object-boundaries/) · [驱动与点屏](/posts/rk3588/drm-kms/) · [图层合成](/posts/rk3588/layer-blend/) · [Atomic 提交](/posts/rk3588/drm-atomic/) · [节点与权限](/posts/rk3588/drm-card-render/) · [屏幕撕裂](/posts/rk3588/tearing/) · [调试工具](/posts/rk3588/drm-debug-tools/) · [RV1126B 硬件](/posts/rk3588/rv1126b-display/)
+[显示软件栈](/posts/rk3588/display-stack/) · [对象边界](/posts/rk3588/drm-object-boundaries/) · [驱动与点屏](/posts/rk3588/drm-kms/) · [图层合成](/posts/rk3588/layer-blend/) · [Atomic 提交](/posts/rk3588/drm-atomic/) · [节点与权限](/posts/rk3588/drm-card-render/) · [文件上下文与控制权](/posts/rk3588/drm-file-context-master/) · [屏幕撕裂](/posts/rk3588/tearing/) · [调试工具](/posts/rk3588/drm-debug-tools/) · [RV1126B 硬件](/posts/rk3588/rv1126b-display/)
 
 ## 参考资料
 

@@ -32,7 +32,7 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 
 ## DRM / KMS 显示系列
 
-从「屏幕上一片黑」到「图层为什么叠错」，这九篇按阅读顺序排：
+从「屏幕上一片黑」到「图层为什么叠错」，这十篇按阅读顺序排：
 
 - [Linux 显示软件栈精读](/posts/rk3588/display-stack/)——先搞清 fbdev、DRM、KMS 与 Qt/Weston 各在哪一层
 - [DRM/KMS 对象边界精读](/posts/rk3588/drm-object-boundaries/)——Framebuffer 描述图像，Plane 描述显示，CRTC 组织输出
@@ -40,6 +40,7 @@ txp《V4L2 源码深度解析》系列（站内收录部分），按篇号排列
 - [DRM/KMS 图层合成精读](/posts/rk3588/layer-blend/)——zpos、Alpha、Blend Mode 与窗口硬限制
 - [DRM Atomic 精读](/posts/rk3588/drm-atomic/)——一次提交从应用到寄存器的四站，和 `swap_state` 那个坑
 - [DRM 的 card 与 render 节点](/posts/rk3588/drm-card-render/)——两套权限：谁能改屏幕，谁只能画图
+- [DRM 文件上下文与显示控制权](/posts/rk3588/drm-file-context-master/)——fd / drm_file / handle、dup 与事件队列、Master 与 errno 排查
 - [屏幕为什么撕裂](/posts/rk3588/tearing/)——扫描时序、Page Flip 与缓冲所有权
 - [RK3588 DRM 调试工具速查](/posts/rk3588/drm-debug-tools/)——modetest、drm_info、IGT 与内核侧三件
 - [RV1126B 显示硬件全景精读](/posts/rk3588/rv1126b-display/)——VOP、RGA、DSI 与 RGB 各管什么
