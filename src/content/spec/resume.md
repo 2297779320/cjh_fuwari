@@ -2,7 +2,7 @@
 
 **嵌入式 Linux 音视频 / 端侧 AI 开发工程师** · 北京 · 在职 · 7 年经验 · [2297779320@qq.com](mailto:2297779320@qq.com)
 
-博客：[2297779320.github.io/cjh_fuwari](https://2297779320.github.io/cjh_fuwari/)
+博客：[2297779320.github.io/cjh_fuwari](https://2297779320.github.io/cjh_fuwari/)（100+ 篇技术笔记）
 
 **求职意向**：嵌入式 Linux 音视频 / 端侧 AI 复合型工程师（北京）｜期望年薪 30 万+
 
@@ -12,15 +12,19 @@
 - **端侧 AI 全链路落地**：主导自研 MorphEdge 端侧 LLM 会议纪要产品（团队 3 人），完成 12 个模型在算能 CV84X6 上的 bmodel 转换与量化验收，实现 4B / 8B / 9B LLM 本地部署，全程数据不出域。
 - **性能与稳定性**：分布式帧同步 ≤ 5 帧、单屏 ≤ 3 帧；单机最高 **64 路 720P@30** 视频拉流，长时间运行输出稳定。
 - **工程化与提效**：设计三层进程模型、四层 Manifest 与任务化 LLM 引擎 + 预算表；借助 CrommaCode 跨 Agent 平台与固定服务器 Docker 高效落地，把「能跑」做成「可复现」。
+- **技术沉淀**：维护技术博客 100+ 篇精读笔记，系统精读 V4L2 / DRM-KMS / ALSA 内核设备模型、RT-Thread / BSP、算能 Sophon 与 AI Agent 工程，并回落到真机与项目。
 
 ## 专业技能
 
 | 方向 | 内容 |
 | --- | --- |
-| 多媒体与驱动 | V4L2 / ALSA / DRM；RK RGA / MPP；YUV / RGB、H.264 / H.265、AAC；TS 复用、RTSP / RTMP / HLS / SRT 推拉流 |
-| 端侧 AI | 算能 Sophon（bmrt / bmvpu / tpu-mlir）、bmodel 量化（F32 / F16 / bf16 / AWQ / GPTQ）；Qwen3 / GLM-4 / Qwen2.5-VL 部署；Prompt 工程、map-reduce、混合检索（稠密 + BM25 + RRF）、LoRA 训练与合并、YOLO 训练与 ONNX 导出 |
-| 系统与并发 | Linux 应用与字符设备驱动、多进程多线程、epoll、UDS / 回环 TCP、共享内存 |
+| 多媒体与驱动 | V4L2（含 subdev / Media Request）/ ALSA（PCM 设备模型）/ DRM-KMS（Atomic 图层合成）；RK RGA / MPP；YUV / RGB、H.264 / H.265、AAC；TS 复用、RTSP / RTMP / HLS / SRT 推拉流 |
+| 端侧 AI | 算能 Sophon（libsophon / BM Runtime / BMLIB / bmvpu / tpu-mlir）、bmodel 量化（F32 / F16 / bf16 / AWQ / GPTQ）；Qwen3 / GLM-4 / Qwen2.5-VL / MiniCPM-V 部署；Prompt 工程、map-reduce、混合检索（稠密 + BM25 + RRF）、LoRA 训练与合并、YOLO11s / RTMDet 训练与 ONNX 导出 |
+| 系统与并发 | Linux 应用与字符设备驱动、多进程多线程、epoll、UDS / 回环 TCP、共享内存；RT-Thread 内核与 BSP |
 | 工具与协议 | GDB、valgrind、Makefile / CMake、Git / SVN；TCP / UDP、JSON-RPC、HTTP / WSS、systemd |
+| 音视频协议 | RTP / RTSP / RTMP / HLS / SRT / WebRTC（含丢包语义）；MP4 / TS / FLV 封装、H.264 / H.265 / AV1；FFmpeg 录制同步、hevc_mp4toannexb、slice 线程 |
+| 内核与设备模型（精读） | V4L2（subdev / Media Request / Media Controller / USERPTR）；DRM / KMS（Atomic、Plane / zpos / Blend、card 与 render 节点）；ALSA PCM（Card / Device / Subdevice、阻塞读写）；DMA-BUF / IOMMU、OTA 与安全启动 |
+| AI Agent 与模型（精读） | Agent 架构与工具调用、Function Calling、RAG、LangGraph、多 Agent 编排、KV Cache、Model Routing、模型评测与选型、SFT / RLHF / DPO、端侧模型基础 |
 | 语言 | C、C++17、Python、Shell |
 | 图形与前端 | AWTK、Qt；银河麒麟客户端开发 |
 | AI 提效 | CrommaCode（跨 Agent 平台，支持移动设备控制）、Claude Code；固定服务器 Docker 环境快速复现与部署 |
@@ -135,6 +139,9 @@
 ## 熟悉领域
 
 - **RT-Thread / BSP**：熟悉内核机制与 BSP 流程（`rt_hw_board_init`、libcpu、启动汇编、设备树、CV84X6 Linux BSP 启动链），已输出系列技术博客并有真机实操经验。
+- **嵌入式设备模型（精读）**：V4L2（subdev、Media Request、Media Controller、USERPTR、STREAMOFF）、DRM/KMS（Atomic 提交、card 与 render 节点、图层合成、撕裂与 Page Flip、调试工具）、ALSA PCM（Card / Device / Subdevice、阻塞读写唤醒链），均有系列精读笔记。
+- **音视频协议与封装（精读）**：RTSP / RTP / RTMP / WebRTC / SRT / HLS、MP4 / TS / FLV 容器、H.264 / H.265 / AV1、FFmpeg 录制同步与切片线程，结合 `minicodec` / `StreamServer` 实际链路。
+- **AI Agent 与模型工程（精读）**：Agent 架构与工具调用、Function Calling、RAG、LangGraph、多 Agent 编排、KV Cache、Model Routing、模型评测与选型、SFT / RLHF / DPO、端侧模型基础，结合 MorphEdge / MorphModels 实践。
 - **AI 提效**：熟悉 CrommaCode 跨 Agent 平台（支持移动设备控制）、Claude Code 等工具，结合固定服务器 Docker 环境，快速复现并落地模型转换、部署流程。
 
 ## 教育经历
